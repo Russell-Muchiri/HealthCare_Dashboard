@@ -1,0 +1,10 @@
+dept_name,dept_type,target_wait_mins,total_visits,avg_wait_mins,median_wait_mins,p95_wait_mins,avg_los_hrs,breach_rate_pct,comorbidity_rate_pct,bottleneck_score,bottleneck_rank,rag_status
+Radiology,diagnostic,120,3212,81.7,61.7,214.8,7.36,19.55,30.7,0.6824,1,Red
+Outpatient Clinic,outpatient,180,3304,101.6,82.8,235.0,5.27,10.53,32.7,0.5655,2,Amber
+Accident & Emergency,emergency,240,13105,52.7,35.2,153.1,105.54,1.65,31.5,0.4551,3,Amber
+General Medicine,inpatient,480,8497,84.6,63.1,224.0,36.27,0.38,30.8,0.373,4,Amber
+Surgical Ward,inpatient,360,5648,62.4,51.1,149.5,45.58,0.11,31.3,0.3095,5,Green
+Cardiology,inpatient,360,4755,56.2,40.3,154.8,29.51,0.42,30.6,0.2532,6,Green
+Paediatrics,inpatient,360,3658,56.0,41.0,153.6,24.41,0.36,32.3,0.2381,7,Green
+ICU,inpatient,60,1907,5.9,4.2,15.7,96.25,0.05,31.8,0.2279,8,Green
+Maternity,inpatient,480,2802,51.2,41.6,120.5,15.53,0.0,31.1,0.1914,9,Green

@@ -1,0 +1,1317 @@
+dept_name,day_of_week,day_name,arrival_hour,visit_count,avg_wait_mins,breach_rate_pct
+Accident & Emergency,1,Monday,0,27,49.2,0.0
+Accident & Emergency,1,Monday,1,13,49.0,0.0
+Accident & Emergency,1,Monday,2,18,39.7,0.0
+Accident & Emergency,1,Monday,3,11,126.8,9.1
+Accident & Emergency,1,Monday,4,21,43.7,0.0
+Accident & Emergency,1,Monday,5,45,43.5,0.0
+Accident & Emergency,1,Monday,6,92,63.8,4.3
+Accident & Emergency,1,Monday,7,123,54.4,1.6
+Accident & Emergency,1,Monday,8,170,46.9,1.2
+Accident & Emergency,1,Monday,9,160,65.0,3.8
+Accident & Emergency,1,Monday,10,167,55.7,2.4
+Accident & Emergency,1,Monday,11,138,48.5,1.4
+Accident & Emergency,1,Monday,12,124,56.8,0.0
+Accident & Emergency,1,Monday,13,116,50.8,0.9
+Accident & Emergency,1,Monday,14,115,52.0,0.9
+Accident & Emergency,1,Monday,15,120,54.4,1.7
+Accident & Emergency,1,Monday,16,95,55.8,3.2
+Accident & Emergency,1,Monday,17,105,47.6,1.0
+Accident & Emergency,1,Monday,18,102,53.6,2.9
+Accident & Emergency,1,Monday,19,80,56.5,2.5
+Accident & Emergency,1,Monday,20,61,38.6,0.0
+Accident & Emergency,1,Monday,21,57,55.3,1.8
+Accident & Emergency,1,Monday,22,45,37.1,0.0
+Accident & Emergency,1,Monday,23,25,54.8,0.0
+Accident & Emergency,2,Tuesday,0,25,59.0,4.0
+Accident & Emergency,2,Tuesday,1,12,43.5,0.0
+Accident & Emergency,2,Tuesday,2,13,84.1,7.7
+Accident & Emergency,2,Tuesday,3,8,44.5,0.0
+Accident & Emergency,2,Tuesday,4,26,58.8,3.8
+Accident & Emergency,2,Tuesday,5,53,52.9,0.0
+Accident & Emergency,2,Tuesday,6,96,50.1,0.0
+Accident & Emergency,2,Tuesday,7,122,53.9,1.6
+Accident & Emergency,2,Tuesday,8,151,55.1,1.3
+Accident & Emergency,2,Tuesday,9,144,52.1,0.7
+Accident & Emergency,2,Tuesday,10,155,53.1,2.6
+Accident & Emergency,2,Tuesday,11,164,51.1,1.8
+Accident & Emergency,2,Tuesday,12,132,53.2,1.5
+Accident & Emergency,2,Tuesday,13,99,46.4,0.0
+Accident & Emergency,2,Tuesday,14,105,51.6,1.9
+Accident & Emergency,2,Tuesday,15,113,52.1,1.8
+Accident & Emergency,2,Tuesday,16,109,50.2,0.0
+Accident & Emergency,2,Tuesday,17,97,65.6,4.1
+Accident & Emergency,2,Tuesday,18,102,50.6,2.0
+Accident & Emergency,2,Tuesday,19,99,70.2,5.1
+Accident & Emergency,2,Tuesday,20,61,51.4,4.9
+Accident & Emergency,2,Tuesday,21,51,51.5,0.0
+Accident & Emergency,2,Tuesday,22,43,49.6,0.0
+Accident & Emergency,2,Tuesday,23,27,47.2,0.0
+Accident & Emergency,3,Wednesday,0,30,39.0,0.0
+Accident & Emergency,3,Wednesday,1,19,45.2,0.0
+Accident & Emergency,3,Wednesday,2,16,44.9,0.0
+Accident & Emergency,3,Wednesday,3,12,53.8,0.0
+Accident & Emergency,3,Wednesday,4,25,59.4,4.0
+Accident & Emergency,3,Wednesday,5,62,84.4,6.5
+Accident & Emergency,3,Wednesday,6,97,50.3,2.1
+Accident & Emergency,3,Wednesday,7,138,48.1,1.4
+Accident & Emergency,3,Wednesday,8,167,47.1,0.6
+Accident & Emergency,3,Wednesday,9,167,60.6,3.0
+Accident & Emergency,3,Wednesday,10,152,51.4,1.3
+Accident & Emergency,3,Wednesday,11,134,41.5,0.7
+Accident & Emergency,3,Wednesday,12,141,54.1,1.4
+Accident & Emergency,3,Wednesday,13,103,61.1,1.0
+Accident & Emergency,3,Wednesday,14,97,46.7,0.0
+Accident & Emergency,3,Wednesday,15,117,57.0,1.7
+Accident & Emergency,3,Wednesday,16,99,51.8,0.0
+Accident & Emergency,3,Wednesday,17,101,46.2,1.0
+Accident & Emergency,3,Wednesday,18,112,52.0,2.7
+Accident & Emergency,3,Wednesday,19,87,54.1,1.1
+Accident & Emergency,3,Wednesday,20,67,44.8,0.0
+Accident & Emergency,3,Wednesday,21,44,49.2,2.3
+Accident & Emergency,3,Wednesday,22,45,43.6,0.0
+Accident & Emergency,3,Wednesday,23,23,64.1,8.7
+Accident & Emergency,4,Thursday,0,20,40.7,0.0
+Accident & Emergency,4,Thursday,1,9,49.8,0.0
+Accident & Emergency,4,Thursday,2,9,62.7,0.0
+Accident & Emergency,4,Thursday,3,11,56.5,0.0
+Accident & Emergency,4,Thursday,4,20,49.2,0.0
+Accident & Emergency,4,Thursday,5,64,57.9,1.6
+Accident & Emergency,4,Thursday,6,72,63.3,1.4
+Accident & Emergency,4,Thursday,7,130,62.4,5.4
+Accident & Emergency,4,Thursday,8,141,51.9,0.7
+Accident & Emergency,4,Thursday,9,159,54.7,1.3
+Accident & Emergency,4,Thursday,10,155,57.7,2.6
+Accident & Emergency,4,Thursday,11,127,49.8,1.6
+Accident & Emergency,4,Thursday,12,119,56.0,3.4
+Accident & Emergency,4,Thursday,13,101,57.0,2.0
+Accident & Emergency,4,Thursday,14,101,60.1,3.0
+Accident & Emergency,4,Thursday,15,118,56.6,1.7
+Accident & Emergency,4,Thursday,16,102,48.8,1.0
+Accident & Emergency,4,Thursday,17,95,49.5,0.0
+Accident & Emergency,4,Thursday,18,100,48.2,1.0
+Accident & Emergency,4,Thursday,19,77,58.3,0.0
+Accident & Emergency,4,Thursday,20,48,62.8,4.2
+Accident & Emergency,4,Thursday,21,46,51.6,2.2
+Accident & Emergency,4,Thursday,22,39,64.6,5.1
+Accident & Emergency,4,Thursday,23,23,83.8,8.7
+Accident & Emergency,5,Friday,0,21,51.6,0.0
+Accident & Emergency,5,Friday,1,14,78.4,7.1
+Accident & Emergency,5,Friday,2,17,43.2,0.0
+Accident & Emergency,5,Friday,3,16,57.2,0.0
+Accident & Emergency,5,Friday,4,33,51.8,0.0
+Accident & Emergency,5,Friday,5,51,41.7,0.0
+Accident & Emergency,5,Friday,6,94,49.3,1.1
+Accident & Emergency,5,Friday,7,121,46.4,0.8
+Accident & Emergency,5,Friday,8,164,51.0,1.2
+Accident & Emergency,5,Friday,9,174,54.2,1.7
+Accident & Emergency,5,Friday,10,142,48.1,0.0
+Accident & Emergency,5,Friday,11,132,50.9,0.8
+Accident & Emergency,5,Friday,12,131,47.0,0.0
+Accident & Emergency,5,Friday,13,91,46.3,1.1
+Accident & Emergency,5,Friday,14,111,66.8,1.8
+Accident & Emergency,5,Friday,15,85,62.4,1.2
+Accident & Emergency,5,Friday,16,105,58.5,3.8
+Accident & Emergency,5,Friday,17,90,56.5,3.3
+Accident & Emergency,5,Friday,18,102,57.3,2.0
+Accident & Emergency,5,Friday,19,68,49.2,0.0
+Accident & Emergency,5,Friday,20,48,44.1,2.1
+Accident & Emergency,5,Friday,21,41,36.3,0.0
+Accident & Emergency,5,Friday,22,40,54.7,0.0
+Accident & Emergency,5,Friday,23,20,48.3,0.0
+Accident & Emergency,6,Saturday,0,23,40.3,0.0
+Accident & Emergency,6,Saturday,1,26,44.7,0.0
+Accident & Emergency,6,Saturday,2,17,54.6,5.9
+Accident & Emergency,6,Saturday,3,20,74.7,5.0
+Accident & Emergency,6,Saturday,4,23,63.0,4.3
+Accident & Emergency,6,Saturday,5,30,51.1,6.7
+Accident & Emergency,6,Saturday,6,44,47.9,2.3
+Accident & Emergency,6,Saturday,7,67,55.2,3.0
+Accident & Emergency,6,Saturday,8,83,48.3,1.2
+Accident & Emergency,6,Saturday,9,98,51.6,1.0
+Accident & Emergency,6,Saturday,10,88,43.8,0.0
+Accident & Emergency,6,Saturday,11,80,49.7,0.0
+Accident & Emergency,6,Saturday,12,93,56.2,1.1
+Accident & Emergency,6,Saturday,13,95,47.1,2.1
+Accident & Emergency,6,Saturday,14,83,52.2,1.2
+Accident & Emergency,6,Saturday,15,86,49.2,1.2
+Accident & Emergency,6,Saturday,16,72,59.1,2.8
+Accident & Emergency,6,Saturday,17,109,50.4,3.7
+Accident & Emergency,6,Saturday,18,118,49.0,1.7
+Accident & Emergency,6,Saturday,19,115,44.5,1.7
+Accident & Emergency,6,Saturday,20,81,53.9,2.5
+Accident & Emergency,6,Saturday,21,76,57.5,1.3
+Accident & Emergency,6,Saturday,22,75,55.2,1.3
+Accident & Emergency,6,Saturday,23,42,49.5,2.4
+Accident & Emergency,7,Sunday,0,27,62.1,3.7
+Accident & Emergency,7,Sunday,1,12,52.5,0.0
+Accident & Emergency,7,Sunday,2,21,47.4,0.0
+Accident & Emergency,7,Sunday,3,24,50.8,0.0
+Accident & Emergency,7,Sunday,4,20,63.3,0.0
+Accident & Emergency,7,Sunday,5,32,54.4,3.1
+Accident & Emergency,7,Sunday,6,48,42.0,0.0
+Accident & Emergency,7,Sunday,7,77,62.5,3.9
+Accident & Emergency,7,Sunday,8,103,50.5,1.0
+Accident & Emergency,7,Sunday,9,98,47.5,1.0
+Accident & Emergency,7,Sunday,10,100,39.4,0.0
+Accident & Emergency,7,Sunday,11,84,46.2,1.2
+Accident & Emergency,7,Sunday,12,84,48.1,1.2
+Accident & Emergency,7,Sunday,13,75,55.6,4.0
+Accident & Emergency,7,Sunday,14,81,49.5,0.0
+Accident & Emergency,7,Sunday,15,77,56.3,2.6
+Accident & Emergency,7,Sunday,16,84,47.7,0.0
+Accident & Emergency,7,Sunday,17,73,46.2,1.4
+Accident & Emergency,7,Sunday,18,101,54.2,1.0
+Accident & Emergency,7,Sunday,19,108,50.0,0.9
+Accident & Emergency,7,Sunday,20,80,52.0,3.8
+Accident & Emergency,7,Sunday,21,77,63.7,3.9
+Accident & Emergency,7,Sunday,22,57,40.3,1.8
+Accident & Emergency,7,Sunday,23,29,44.9,0.0
+Cardiology,1,Monday,0,11,48.2,0.0
+Cardiology,1,Monday,1,7,63.3,0.0
+Cardiology,1,Monday,2,7,52.1,0.0
+Cardiology,1,Monday,3,5,23.8,0.0
+Cardiology,1,Monday,4,2,12.1,0.0
+Cardiology,1,Monday,5,19,45.9,0.0
+Cardiology,1,Monday,6,31,63.7,0.0
+Cardiology,1,Monday,7,51,52.2,0.0
+Cardiology,1,Monday,8,82,64.3,0.0
+Cardiology,1,Monday,9,74,63.0,0.0
+Cardiology,1,Monday,10,75,68.3,0.0
+Cardiology,1,Monday,11,64,54.8,0.0
+Cardiology,1,Monday,12,55,53.4,0.0
+Cardiology,1,Monday,13,55,52.2,1.8
+Cardiology,1,Monday,14,44,51.3,0.0
+Cardiology,1,Monday,15,41,57.5,0.0
+Cardiology,1,Monday,16,30,59.6,0.0
+Cardiology,1,Monday,17,24,49.1,0.0
+Cardiology,1,Monday,18,29,45.5,0.0
+Cardiology,1,Monday,19,10,55.9,0.0
+Cardiology,1,Monday,20,10,74.6,0.0
+Cardiology,1,Monday,21,5,59.7,0.0
+Cardiology,1,Monday,22,11,30.0,0.0
+Cardiology,1,Monday,23,10,60.6,0.0
+Cardiology,2,Tuesday,0,8,67.9,0.0
+Cardiology,2,Tuesday,1,10,58.3,0.0
+Cardiology,2,Tuesday,2,12,54.1,0.0
+Cardiology,2,Tuesday,3,4,36.6,0.0
+Cardiology,2,Tuesday,4,6,64.6,0.0
+Cardiology,2,Tuesday,5,14,74.5,0.0
+Cardiology,2,Tuesday,6,33,61.5,3.0
+Cardiology,2,Tuesday,7,39,60.6,0.0
+Cardiology,2,Tuesday,8,86,54.5,0.0
+Cardiology,2,Tuesday,9,65,59.5,0.0
+Cardiology,2,Tuesday,10,85,50.5,0.0
+Cardiology,2,Tuesday,11,63,45.5,0.0
+Cardiology,2,Tuesday,12,59,57.0,0.0
+Cardiology,2,Tuesday,13,50,64.9,0.0
+Cardiology,2,Tuesday,14,43,47.8,0.0
+Cardiology,2,Tuesday,15,50,54.8,0.0
+Cardiology,2,Tuesday,16,34,51.8,0.0
+Cardiology,2,Tuesday,17,24,51.0,0.0
+Cardiology,2,Tuesday,18,21,58.6,0.0
+Cardiology,2,Tuesday,19,13,43.9,0.0
+Cardiology,2,Tuesday,20,17,59.2,0.0
+Cardiology,2,Tuesday,21,4,31.0,0.0
+Cardiology,2,Tuesday,22,6,15.0,0.0
+Cardiology,2,Tuesday,23,5,49.3,0.0
+Cardiology,3,Wednesday,0,6,61.2,0.0
+Cardiology,3,Wednesday,1,2,46.3,0.0
+Cardiology,3,Wednesday,2,7,50.1,0.0
+Cardiology,3,Wednesday,3,6,46.0,0.0
+Cardiology,3,Wednesday,4,4,49.2,0.0
+Cardiology,3,Wednesday,5,14,50.4,0.0
+Cardiology,3,Wednesday,6,19,58.1,0.0
+Cardiology,3,Wednesday,7,46,50.3,0.0
+Cardiology,3,Wednesday,8,89,57.1,0.0
+Cardiology,3,Wednesday,9,70,46.9,0.0
+Cardiology,3,Wednesday,10,82,50.0,0.0
+Cardiology,3,Wednesday,11,67,63.7,1.5
+Cardiology,3,Wednesday,12,52,49.0,0.0
+Cardiology,3,Wednesday,13,40,55.9,0.0
+Cardiology,3,Wednesday,14,45,49.4,0.0
+Cardiology,3,Wednesday,15,48,68.1,0.0
+Cardiology,3,Wednesday,16,37,52.5,0.0
+Cardiology,3,Wednesday,17,36,65.9,0.0
+Cardiology,3,Wednesday,18,16,49.1,0.0
+Cardiology,3,Wednesday,19,14,50.8,0.0
+Cardiology,3,Wednesday,20,8,45.9,0.0
+Cardiology,3,Wednesday,21,5,40.1,0.0
+Cardiology,3,Wednesday,22,3,87.2,0.0
+Cardiology,3,Wednesday,23,5,37.4,0.0
+Cardiology,4,Thursday,0,4,32.0,0.0
+Cardiology,4,Thursday,1,8,81.1,0.0
+Cardiology,4,Thursday,2,7,35.8,0.0
+Cardiology,4,Thursday,3,2,34.8,0.0
+Cardiology,4,Thursday,4,10,115.5,10.0
+Cardiology,4,Thursday,5,13,39.9,0.0
+Cardiology,4,Thursday,6,18,54.3,0.0
+Cardiology,4,Thursday,7,44,59.3,0.0
+Cardiology,4,Thursday,8,69,54.4,0.0
+Cardiology,4,Thursday,9,74,51.9,0.0
+Cardiology,4,Thursday,10,72,59.0,0.0
+Cardiology,4,Thursday,11,44,59.2,2.3
+Cardiology,4,Thursday,12,62,54.6,0.0
+Cardiology,4,Thursday,13,44,58.0,0.0
+Cardiology,4,Thursday,14,42,61.4,2.4
+Cardiology,4,Thursday,15,36,69.1,0.0
+Cardiology,4,Thursday,16,35,73.4,0.0
+Cardiology,4,Thursday,17,36,64.4,2.8
+Cardiology,4,Thursday,18,20,34.0,0.0
+Cardiology,4,Thursday,19,15,83.3,0.0
+Cardiology,4,Thursday,20,12,32.7,0.0
+Cardiology,4,Thursday,21,4,56.8,0.0
+Cardiology,4,Thursday,22,6,39.9,0.0
+Cardiology,4,Thursday,23,9,34.0,0.0
+Cardiology,5,Friday,0,3,97.4,0.0
+Cardiology,5,Friday,1,9,20.4,0.0
+Cardiology,5,Friday,2,4,34.3,0.0
+Cardiology,5,Friday,3,7,37.3,0.0
+Cardiology,5,Friday,4,11,74.6,0.0
+Cardiology,5,Friday,5,13,50.9,0.0
+Cardiology,5,Friday,6,28,53.6,0.0
+Cardiology,5,Friday,7,44,72.9,0.0
+Cardiology,5,Friday,8,61,50.3,1.6
+Cardiology,5,Friday,9,79,54.9,0.0
+Cardiology,5,Friday,10,57,63.7,1.8
+Cardiology,5,Friday,11,57,54.2,0.0
+Cardiology,5,Friday,12,44,66.1,0.0
+Cardiology,5,Friday,13,42,62.2,2.4
+Cardiology,5,Friday,14,47,38.7,0.0
+Cardiology,5,Friday,15,44,57.0,0.0
+Cardiology,5,Friday,16,40,55.3,0.0
+Cardiology,5,Friday,17,34,54.9,0.0
+Cardiology,5,Friday,18,29,55.4,0.0
+Cardiology,5,Friday,19,24,54.1,0.0
+Cardiology,5,Friday,20,11,51.2,0.0
+Cardiology,5,Friday,21,5,91.1,0.0
+Cardiology,5,Friday,22,5,59.3,0.0
+Cardiology,5,Friday,23,7,20.4,0.0
+Cardiology,6,Saturday,0,4,41.0,0.0
+Cardiology,6,Saturday,1,5,105.4,0.0
+Cardiology,6,Saturday,2,7,104.8,0.0
+Cardiology,6,Saturday,3,4,18.0,0.0
+Cardiology,6,Saturday,4,3,47.9,0.0
+Cardiology,6,Saturday,5,10,62.2,0.0
+Cardiology,6,Saturday,6,29,36.8,0.0
+Cardiology,6,Saturday,7,32,62.7,0.0
+Cardiology,6,Saturday,8,52,64.1,0.0
+Cardiology,6,Saturday,9,59,54.4,1.7
+Cardiology,6,Saturday,10,54,56.5,0.0
+Cardiology,6,Saturday,11,54,59.2,0.0
+Cardiology,6,Saturday,12,29,57.9,3.4
+Cardiology,6,Saturday,13,35,56.7,0.0
+Cardiology,6,Saturday,14,46,58.1,2.2
+Cardiology,6,Saturday,15,31,62.3,0.0
+Cardiology,6,Saturday,16,27,38.7,0.0
+Cardiology,6,Saturday,17,19,72.4,0.0
+Cardiology,6,Saturday,18,20,54.5,0.0
+Cardiology,6,Saturday,19,17,57.3,0.0
+Cardiology,6,Saturday,20,9,40.3,0.0
+Cardiology,6,Saturday,21,2,33.4,0.0
+Cardiology,6,Saturday,22,2,44.4,0.0
+Cardiology,6,Saturday,23,2,29.4,0.0
+Cardiology,7,Sunday,0,5,38.2,0.0
+Cardiology,7,Sunday,1,3,31.3,0.0
+Cardiology,7,Sunday,2,6,86.0,0.0
+Cardiology,7,Sunday,3,5,33.9,0.0
+Cardiology,7,Sunday,4,1,40.2,0.0
+Cardiology,7,Sunday,5,12,94.3,8.3
+Cardiology,7,Sunday,6,20,46.6,0.0
+Cardiology,7,Sunday,7,30,53.8,0.0
+Cardiology,7,Sunday,8,64,63.7,1.6
+Cardiology,7,Sunday,9,68,55.2,0.0
+Cardiology,7,Sunday,10,59,62.2,1.7
+Cardiology,7,Sunday,11,46,50.6,0.0
+Cardiology,7,Sunday,12,47,69.4,4.3
+Cardiology,7,Sunday,13,47,53.6,0.0
+Cardiology,7,Sunday,14,34,43.9,0.0
+Cardiology,7,Sunday,15,38,50.7,0.0
+Cardiology,7,Sunday,16,33,50.6,0.0
+Cardiology,7,Sunday,17,19,55.6,0.0
+Cardiology,7,Sunday,18,18,40.4,0.0
+Cardiology,7,Sunday,19,16,93.1,12.5
+Cardiology,7,Sunday,20,6,34.1,0.0
+Cardiology,7,Sunday,21,3,24.0,0.0
+Cardiology,7,Sunday,22,5,60.7,0.0
+Cardiology,7,Sunday,23,3,78.3,0.0
+General Medicine,1,Monday,0,5,62.5,0.0
+General Medicine,1,Monday,1,12,106.7,0.0
+General Medicine,1,Monday,2,10,55.7,0.0
+General Medicine,1,Monday,3,9,92.2,0.0
+General Medicine,1,Monday,4,8,76.5,0.0
+General Medicine,1,Monday,5,22,97.6,0.0
+General Medicine,1,Monday,6,50,89.9,0.0
+General Medicine,1,Monday,7,100,97.3,1.0
+General Medicine,1,Monday,8,123,82.2,0.8
+General Medicine,1,Monday,9,135,88.4,0.0
+General Medicine,1,Monday,10,123,96.4,2.4
+General Medicine,1,Monday,11,110,97.9,0.9
+General Medicine,1,Monday,12,85,83.0,0.0
+General Medicine,1,Monday,13,92,77.0,0.0
+General Medicine,1,Monday,14,97,91.8,1.0
+General Medicine,1,Monday,15,82,96.5,2.4
+General Medicine,1,Monday,16,65,79.9,0.0
+General Medicine,1,Monday,17,41,98.8,0.0
+General Medicine,1,Monday,18,51,84.3,0.0
+General Medicine,1,Monday,19,36,100.0,0.0
+General Medicine,1,Monday,20,16,68.1,0.0
+General Medicine,1,Monday,21,12,66.7,0.0
+General Medicine,1,Monday,22,14,104.1,0.0
+General Medicine,1,Monday,23,8,47.9,0.0
+General Medicine,2,Tuesday,0,13,80.3,0.0
+General Medicine,2,Tuesday,1,7,93.6,0.0
+General Medicine,2,Tuesday,2,10,117.0,0.0
+General Medicine,2,Tuesday,3,11,50.4,0.0
+General Medicine,2,Tuesday,4,12,55.6,0.0
+General Medicine,2,Tuesday,5,32,69.4,0.0
+General Medicine,2,Tuesday,6,45,95.9,0.0
+General Medicine,2,Tuesday,7,88,94.3,0.0
+General Medicine,2,Tuesday,8,141,80.7,0.0
+General Medicine,2,Tuesday,9,142,73.6,0.0
+General Medicine,2,Tuesday,10,142,84.9,0.0
+General Medicine,2,Tuesday,11,84,83.9,0.0
+General Medicine,2,Tuesday,12,80,72.9,0.0
+General Medicine,2,Tuesday,13,81,80.8,0.0
+General Medicine,2,Tuesday,14,65,84.1,0.0
+General Medicine,2,Tuesday,15,68,85.1,0.0
+General Medicine,2,Tuesday,16,75,80.5,0.0
+General Medicine,2,Tuesday,17,42,83.1,0.0
+General Medicine,2,Tuesday,18,29,89.6,0.0
+General Medicine,2,Tuesday,19,35,79.5,0.0
+General Medicine,2,Tuesday,20,20,122.2,0.0
+General Medicine,2,Tuesday,21,6,85.3,0.0
+General Medicine,2,Tuesday,22,6,101.8,0.0
+General Medicine,2,Tuesday,23,15,78.4,0.0
+General Medicine,3,Wednesday,0,11,51.4,0.0
+General Medicine,3,Wednesday,1,8,84.7,0.0
+General Medicine,3,Wednesday,2,10,124.0,0.0
+General Medicine,3,Wednesday,3,4,65.6,0.0
+General Medicine,3,Wednesday,4,8,79.2,0.0
+General Medicine,3,Wednesday,5,22,74.7,0.0
+General Medicine,3,Wednesday,6,49,71.2,0.0
+General Medicine,3,Wednesday,7,86,83.7,0.0
+General Medicine,3,Wednesday,8,147,79.5,0.0
+General Medicine,3,Wednesday,9,132,84.6,0.8
+General Medicine,3,Wednesday,10,124,81.0,0.0
+General Medicine,3,Wednesday,11,111,80.2,0.0
+General Medicine,3,Wednesday,12,94,86.9,2.1
+General Medicine,3,Wednesday,13,83,90.6,1.2
+General Medicine,3,Wednesday,14,92,75.2,0.0
+General Medicine,3,Wednesday,15,80,100.5,1.3
+General Medicine,3,Wednesday,16,65,84.5,0.0
+General Medicine,3,Wednesday,17,61,81.4,0.0
+General Medicine,3,Wednesday,18,42,58.3,0.0
+General Medicine,3,Wednesday,19,34,85.3,0.0
+General Medicine,3,Wednesday,20,24,69.0,0.0
+General Medicine,3,Wednesday,21,8,108.8,0.0
+General Medicine,3,Wednesday,22,14,65.8,0.0
+General Medicine,3,Wednesday,23,9,85.9,0.0
+General Medicine,4,Thursday,0,11,41.8,0.0
+General Medicine,4,Thursday,1,9,57.3,0.0
+General Medicine,4,Thursday,2,7,114.5,0.0
+General Medicine,4,Thursday,3,9,91.7,0.0
+General Medicine,4,Thursday,4,13,86.2,0.0
+General Medicine,4,Thursday,5,17,87.5,0.0
+General Medicine,4,Thursday,6,34,88.1,2.9
+General Medicine,4,Thursday,7,91,82.2,0.0
+General Medicine,4,Thursday,8,124,80.6,0.0
+General Medicine,4,Thursday,9,145,70.7,0.0
+General Medicine,4,Thursday,10,130,98.3,2.3
+General Medicine,4,Thursday,11,101,78.7,0.0
+General Medicine,4,Thursday,12,86,104.5,2.3
+General Medicine,4,Thursday,13,84,85.8,0.0
+General Medicine,4,Thursday,14,81,79.8,0.0
+General Medicine,4,Thursday,15,66,80.8,0.0
+General Medicine,4,Thursday,16,62,75.3,0.0
+General Medicine,4,Thursday,17,50,83.8,0.0
+General Medicine,4,Thursday,18,42,88.5,0.0
+General Medicine,4,Thursday,19,38,57.9,0.0
+General Medicine,4,Thursday,20,26,80.2,0.0
+General Medicine,4,Thursday,21,4,85.4,0.0
+General Medicine,4,Thursday,22,12,61.5,0.0
+General Medicine,4,Thursday,23,10,92.0,0.0
+General Medicine,5,Friday,0,20,108.0,0.0
+General Medicine,5,Friday,1,15,76.3,0.0
+General Medicine,5,Friday,2,9,102.3,0.0
+General Medicine,5,Friday,3,12,104.8,0.0
+General Medicine,5,Friday,4,11,87.9,0.0
+General Medicine,5,Friday,5,16,56.7,0.0
+General Medicine,5,Friday,6,22,61.1,0.0
+General Medicine,5,Friday,7,68,76.2,0.0
+General Medicine,5,Friday,8,126,90.6,0.8
+General Medicine,5,Friday,9,161,90.2,0.6
+General Medicine,5,Friday,10,120,84.1,0.8
+General Medicine,5,Friday,11,88,73.0,0.0
+General Medicine,5,Friday,12,99,98.0,1.0
+General Medicine,5,Friday,13,62,77.5,0.0
+General Medicine,5,Friday,14,89,73.3,0.0
+General Medicine,5,Friday,15,66,94.7,1.5
+General Medicine,5,Friday,16,51,80.3,0.0
+General Medicine,5,Friday,17,48,83.3,0.0
+General Medicine,5,Friday,18,52,93.4,0.0
+General Medicine,5,Friday,19,28,94.0,0.0
+General Medicine,5,Friday,20,14,62.9,0.0
+General Medicine,5,Friday,21,7,43.5,0.0
+General Medicine,5,Friday,22,9,66.1,0.0
+General Medicine,5,Friday,23,10,94.0,0.0
+General Medicine,6,Saturday,0,12,74.6,0.0
+General Medicine,6,Saturday,1,13,75.0,0.0
+General Medicine,6,Saturday,2,7,66.0,0.0
+General Medicine,6,Saturday,3,13,101.3,0.0
+General Medicine,6,Saturday,4,7,75.4,0.0
+General Medicine,6,Saturday,5,22,112.1,0.0
+General Medicine,6,Saturday,6,31,98.0,0.0
+General Medicine,6,Saturday,7,68,68.0,0.0
+General Medicine,6,Saturday,8,116,80.8,0.0
+General Medicine,6,Saturday,9,107,89.3,0.9
+General Medicine,6,Saturday,10,113,85.9,0.0
+General Medicine,6,Saturday,11,88,89.6,1.1
+General Medicine,6,Saturday,12,72,91.8,0.0
+General Medicine,6,Saturday,13,76,84.0,0.0
+General Medicine,6,Saturday,14,80,84.8,0.0
+General Medicine,6,Saturday,15,65,83.4,0.0
+General Medicine,6,Saturday,16,64,84.2,1.6
+General Medicine,6,Saturday,17,41,95.5,0.0
+General Medicine,6,Saturday,18,33,79.0,0.0
+General Medicine,6,Saturday,19,33,85.7,0.0
+General Medicine,6,Saturday,20,21,67.7,0.0
+General Medicine,6,Saturday,21,8,40.9,0.0
+General Medicine,6,Saturday,22,11,82.2,0.0
+General Medicine,7,Sunday,0,4,134.2,0.0
+General Medicine,7,Sunday,1,8,62.2,0.0
+General Medicine,7,Sunday,2,6,64.6,0.0
+General Medicine,7,Sunday,3,9,110.9,0.0
+General Medicine,7,Sunday,4,10,87.0,0.0
+General Medicine,7,Sunday,5,15,92.7,0.0
+General Medicine,7,Sunday,6,42,69.9,0.0
+General Medicine,7,Sunday,7,64,94.6,0.0
+General Medicine,7,Sunday,8,105,86.0,0.0
+General Medicine,7,Sunday,9,121,81.6,0.0
+General Medicine,7,Sunday,10,104,76.5,0.0
+General Medicine,7,Sunday,11,86,95.8,1.2
+General Medicine,7,Sunday,12,87,89.7,0.0
+General Medicine,7,Sunday,13,76,79.6,0.0
+General Medicine,7,Sunday,14,70,72.7,0.0
+General Medicine,7,Sunday,15,58,100.0,0.0
+General Medicine,7,Sunday,16,56,105.5,1.8
+General Medicine,7,Sunday,17,45,109.9,2.2
+General Medicine,7,Sunday,18,35,68.1,0.0
+General Medicine,7,Sunday,19,28,93.9,3.6
+General Medicine,7,Sunday,20,22,85.4,0.0
+General Medicine,7,Sunday,21,5,111.9,0.0
+General Medicine,7,Sunday,22,7,38.9,0.0
+General Medicine,7,Sunday,23,5,79.8,0.0
+ICU,1,Monday,0,1,2.6,0.0
+ICU,1,Monday,1,3,6.1,0.0
+ICU,1,Monday,2,3,6.5,0.0
+ICU,1,Monday,3,2,7.6,0.0
+ICU,1,Monday,4,4,6.1,0.0
+ICU,1,Monday,5,3,1.8,0.0
+ICU,1,Monday,6,6,4.4,0.0
+ICU,1,Monday,7,24,6.6,0.0
+ICU,1,Monday,8,25,5.5,0.0
+ICU,1,Monday,9,33,4.6,0.0
+ICU,1,Monday,10,36,6.6,0.0
+ICU,1,Monday,11,16,9.4,0.0
+ICU,1,Monday,12,22,7.1,0.0
+ICU,1,Monday,13,10,7.0,0.0
+ICU,1,Monday,14,23,8.1,0.0
+ICU,1,Monday,15,8,4.2,0.0
+ICU,1,Monday,16,18,6.9,0.0
+ICU,1,Monday,17,20,8.1,0.0
+ICU,1,Monday,18,11,4.8,0.0
+ICU,1,Monday,19,9,8.1,0.0
+ICU,1,Monday,20,7,6.4,0.0
+ICU,1,Monday,22,1,6.0,0.0
+ICU,1,Monday,23,5,3.6,0.0
+ICU,2,Tuesday,1,5,2.1,0.0
+ICU,2,Tuesday,2,1,1.9,0.0
+ICU,2,Tuesday,3,3,11.1,0.0
+ICU,2,Tuesday,4,3,5.2,0.0
+ICU,2,Tuesday,5,2,3.3,0.0
+ICU,2,Tuesday,6,4,6.3,0.0
+ICU,2,Tuesday,7,18,4.6,0.0
+ICU,2,Tuesday,8,35,6.2,0.0
+ICU,2,Tuesday,9,31,4.8,0.0
+ICU,2,Tuesday,10,19,8.6,0.0
+ICU,2,Tuesday,11,23,11.1,4.3
+ICU,2,Tuesday,12,26,7.7,0.0
+ICU,2,Tuesday,13,20,3.7,0.0
+ICU,2,Tuesday,14,19,4.4,0.0
+ICU,2,Tuesday,15,20,4.8,0.0
+ICU,2,Tuesday,16,16,4.3,0.0
+ICU,2,Tuesday,17,17,7.3,0.0
+ICU,2,Tuesday,18,8,5.6,0.0
+ICU,2,Tuesday,19,9,5.6,0.0
+ICU,2,Tuesday,20,5,4.4,0.0
+ICU,2,Tuesday,21,1,3.4,0.0
+ICU,2,Tuesday,22,3,5.6,0.0
+ICU,2,Tuesday,23,2,13.1,0.0
+ICU,3,Wednesday,0,3,11.4,0.0
+ICU,3,Wednesday,1,1,5.4,0.0
+ICU,3,Wednesday,2,7,6.4,0.0
+ICU,3,Wednesday,3,1,3.8,0.0
+ICU,3,Wednesday,4,5,3.9,0.0
+ICU,3,Wednesday,5,1,8.8,0.0
+ICU,3,Wednesday,6,11,5.7,0.0
+ICU,3,Wednesday,7,25,5.4,0.0
+ICU,3,Wednesday,8,29,5.7,0.0
+ICU,3,Wednesday,9,30,4.9,0.0
+ICU,3,Wednesday,10,32,5.5,0.0
+ICU,3,Wednesday,11,22,6.1,0.0
+ICU,3,Wednesday,12,29,6.7,0.0
+ICU,3,Wednesday,13,24,4.6,0.0
+ICU,3,Wednesday,14,25,5.1,0.0
+ICU,3,Wednesday,15,12,5.1,0.0
+ICU,3,Wednesday,16,9,4.7,0.0
+ICU,3,Wednesday,17,13,5.1,0.0
+ICU,3,Wednesday,18,5,5.0,0.0
+ICU,3,Wednesday,19,3,5.5,0.0
+ICU,3,Wednesday,20,3,8.0,0.0
+ICU,3,Wednesday,21,3,4.1,0.0
+ICU,3,Wednesday,22,1,8.2,0.0
+ICU,3,Wednesday,23,3,7.5,0.0
+ICU,4,Thursday,0,5,3.3,0.0
+ICU,4,Thursday,1,4,5.1,0.0
+ICU,4,Thursday,2,3,20.7,0.0
+ICU,4,Thursday,3,2,2.0,0.0
+ICU,4,Thursday,4,1,1.1,0.0
+ICU,4,Thursday,5,4,9.3,0.0
+ICU,4,Thursday,6,9,8.1,0.0
+ICU,4,Thursday,7,23,4.9,0.0
+ICU,4,Thursday,8,33,3.9,0.0
+ICU,4,Thursday,9,30,8.7,0.0
+ICU,4,Thursday,10,26,6.4,0.0
+ICU,4,Thursday,11,23,6.1,0.0
+ICU,4,Thursday,12,18,5.6,0.0
+ICU,4,Thursday,13,19,5.6,0.0
+ICU,4,Thursday,14,21,5.0,0.0
+ICU,4,Thursday,15,18,5.5,0.0
+ICU,4,Thursday,16,16,4.8,0.0
+ICU,4,Thursday,17,16,6.2,0.0
+ICU,4,Thursday,18,11,7.4,0.0
+ICU,4,Thursday,19,5,9.2,0.0
+ICU,4,Thursday,20,4,4.7,0.0
+ICU,4,Thursday,21,3,2.9,0.0
+ICU,4,Thursday,22,3,20.1,0.0
+ICU,4,Thursday,23,1,13.2,0.0
+ICU,5,Friday,0,3,8.9,0.0
+ICU,5,Friday,1,4,4.0,0.0
+ICU,5,Friday,2,2,3.6,0.0
+ICU,5,Friday,3,5,7.3,0.0
+ICU,5,Friday,4,2,1.9,0.0
+ICU,5,Friday,5,5,3.6,0.0
+ICU,5,Friday,6,12,3.8,0.0
+ICU,5,Friday,7,22,6.8,0.0
+ICU,5,Friday,8,36,4.8,0.0
+ICU,5,Friday,9,33,5.6,0.0
+ICU,5,Friday,10,27,6.1,0.0
+ICU,5,Friday,11,24,6.4,0.0
+ICU,5,Friday,12,20,4.0,0.0
+ICU,5,Friday,13,20,4.4,0.0
+ICU,5,Friday,14,21,4.3,0.0
+ICU,5,Friday,15,16,6.9,0.0
+ICU,5,Friday,16,16,5.4,0.0
+ICU,5,Friday,17,13,5.5,0.0
+ICU,5,Friday,18,11,6.6,0.0
+ICU,5,Friday,19,3,6.2,0.0
+ICU,5,Friday,20,3,5.9,0.0
+ICU,5,Friday,21,3,6.6,0.0
+ICU,5,Friday,22,1,5.9,0.0
+ICU,5,Friday,23,1,2.6,0.0
+ICU,6,Saturday,0,4,2.0,0.0
+ICU,6,Saturday,1,5,4.8,0.0
+ICU,6,Saturday,2,2,4.8,0.0
+ICU,6,Saturday,3,1,3.1,0.0
+ICU,6,Saturday,4,1,6.4,0.0
+ICU,6,Saturday,5,3,2.7,0.0
+ICU,6,Saturday,6,5,8.0,0.0
+ICU,6,Saturday,7,18,6.4,0.0
+ICU,6,Saturday,8,28,5.9,0.0
+ICU,6,Saturday,9,23,3.5,0.0
+ICU,6,Saturday,10,23,5.2,0.0
+ICU,6,Saturday,11,15,4.8,0.0
+ICU,6,Saturday,12,10,5.2,0.0
+ICU,6,Saturday,13,11,5.5,0.0
+ICU,6,Saturday,14,13,4.7,0.0
+ICU,6,Saturday,15,14,6.0,0.0
+ICU,6,Saturday,16,6,3.8,0.0
+ICU,6,Saturday,17,9,6.2,0.0
+ICU,6,Saturday,18,6,5.5,0.0
+ICU,6,Saturday,19,1,3.1,0.0
+ICU,6,Saturday,20,3,4.7,0.0
+ICU,6,Saturday,21,2,3.1,0.0
+ICU,6,Saturday,22,2,1.5,0.0
+ICU,6,Saturday,23,1,1.1,0.0
+ICU,7,Sunday,0,1,12.6,0.0
+ICU,7,Sunday,1,1,1.9,0.0
+ICU,7,Sunday,2,2,6.4,0.0
+ICU,7,Sunday,3,6,7.7,0.0
+ICU,7,Sunday,4,1,2.7,0.0
+ICU,7,Sunday,6,5,10.6,0.0
+ICU,7,Sunday,7,13,7.4,0.0
+ICU,7,Sunday,8,19,6.8,0.0
+ICU,7,Sunday,9,31,7.3,0.0
+ICU,7,Sunday,10,19,4.3,0.0
+ICU,7,Sunday,11,21,6.0,0.0
+ICU,7,Sunday,12,27,5.0,0.0
+ICU,7,Sunday,13,13,6.9,0.0
+ICU,7,Sunday,14,13,4.7,0.0
+ICU,7,Sunday,15,10,6.3,0.0
+ICU,7,Sunday,16,9,6.9,0.0
+ICU,7,Sunday,17,9,4.3,0.0
+ICU,7,Sunday,18,10,6.8,0.0
+ICU,7,Sunday,19,3,3.0,0.0
+ICU,7,Sunday,20,6,4.9,0.0
+ICU,7,Sunday,21,1,4.0,0.0
+ICU,7,Sunday,22,2,2.5,0.0
+ICU,7,Sunday,23,1,6.1,0.0
+Maternity,1,Monday,0,5,44.5,0.0
+Maternity,1,Monday,1,4,48.6,0.0
+Maternity,1,Monday,2,2,75.8,0.0
+Maternity,1,Monday,3,7,39.1,0.0
+Maternity,1,Monday,4,3,68.0,0.0
+Maternity,1,Monday,5,7,47.5,0.0
+Maternity,1,Monday,6,10,80.7,0.0
+Maternity,1,Monday,7,27,50.5,0.0
+Maternity,1,Monday,8,44,52.2,0.0
+Maternity,1,Monday,9,50,46.2,0.0
+Maternity,1,Monday,10,54,50.5,0.0
+Maternity,1,Monday,11,28,61.6,0.0
+Maternity,1,Monday,12,36,50.3,0.0
+Maternity,1,Monday,13,25,42.5,0.0
+Maternity,1,Monday,14,21,40.6,0.0
+Maternity,1,Monday,15,27,47.6,0.0
+Maternity,1,Monday,16,21,55.4,0.0
+Maternity,1,Monday,17,15,41.3,0.0
+Maternity,1,Monday,18,13,51.2,0.0
+Maternity,1,Monday,19,6,56.1,0.0
+Maternity,1,Monday,20,9,42.3,0.0
+Maternity,1,Monday,21,2,96.7,0.0
+Maternity,1,Monday,22,4,29.2,0.0
+Maternity,1,Monday,23,4,38.1,0.0
+Maternity,2,Tuesday,0,1,24.8,0.0
+Maternity,2,Tuesday,1,4,22.6,0.0
+Maternity,2,Tuesday,2,4,28.5,0.0
+Maternity,2,Tuesday,3,4,57.7,0.0
+Maternity,2,Tuesday,4,2,19.2,0.0
+Maternity,2,Tuesday,5,2,34.2,0.0
+Maternity,2,Tuesday,6,15,46.1,0.0
+Maternity,2,Tuesday,7,37,49.8,0.0
+Maternity,2,Tuesday,8,36,52.7,0.0
+Maternity,2,Tuesday,9,52,48.3,0.0
+Maternity,2,Tuesday,10,43,52.2,0.0
+Maternity,2,Tuesday,11,40,51.6,0.0
+Maternity,2,Tuesday,12,36,54.9,0.0
+Maternity,2,Tuesday,13,31,55.7,0.0
+Maternity,2,Tuesday,14,33,57.9,0.0
+Maternity,2,Tuesday,15,27,56.2,0.0
+Maternity,2,Tuesday,16,19,46.3,0.0
+Maternity,2,Tuesday,17,21,51.1,0.0
+Maternity,2,Tuesday,18,8,36.1,0.0
+Maternity,2,Tuesday,19,16,60.2,0.0
+Maternity,2,Tuesday,20,5,66.1,0.0
+Maternity,2,Tuesday,21,1,86.2,0.0
+Maternity,2,Tuesday,22,1,98.5,0.0
+Maternity,2,Tuesday,23,3,23.3,0.0
+Maternity,3,Wednesday,0,2,37.3,0.0
+Maternity,3,Wednesday,1,1,93.0,0.0
+Maternity,3,Wednesday,2,6,56.1,0.0
+Maternity,3,Wednesday,3,1,35.9,0.0
+Maternity,3,Wednesday,4,2,28.5,0.0
+Maternity,3,Wednesday,5,9,50.2,0.0
+Maternity,3,Wednesday,6,14,50.2,0.0
+Maternity,3,Wednesday,7,23,45.4,0.0
+Maternity,3,Wednesday,8,33,52.9,0.0
+Maternity,3,Wednesday,9,42,49.4,0.0
+Maternity,3,Wednesday,10,39,58.6,0.0
+Maternity,3,Wednesday,11,36,48.7,0.0
+Maternity,3,Wednesday,12,31,56.2,0.0
+Maternity,3,Wednesday,13,23,47.3,0.0
+Maternity,3,Wednesday,14,22,53.0,0.0
+Maternity,3,Wednesday,15,33,58.5,0.0
+Maternity,3,Wednesday,16,21,52.5,0.0
+Maternity,3,Wednesday,17,11,37.1,0.0
+Maternity,3,Wednesday,18,22,48.7,0.0
+Maternity,3,Wednesday,19,16,52.6,0.0
+Maternity,3,Wednesday,20,8,47.9,0.0
+Maternity,3,Wednesday,21,2,27.0,0.0
+Maternity,3,Wednesday,22,3,31.0,0.0
+Maternity,3,Wednesday,23,3,88.7,0.0
+Maternity,4,Thursday,0,2,37.1,0.0
+Maternity,4,Thursday,1,2,70.5,0.0
+Maternity,4,Thursday,2,2,40.1,0.0
+Maternity,4,Thursday,3,2,71.1,0.0
+Maternity,4,Thursday,5,7,57.0,0.0
+Maternity,4,Thursday,6,15,51.1,0.0
+Maternity,4,Thursday,7,19,57.9,0.0
+Maternity,4,Thursday,8,54,50.5,0.0
+Maternity,4,Thursday,9,49,54.9,0.0
+Maternity,4,Thursday,10,38,45.7,0.0
+Maternity,4,Thursday,11,38,53.9,0.0
+Maternity,4,Thursday,12,40,50.6,0.0
+Maternity,4,Thursday,13,34,44.6,0.0
+Maternity,4,Thursday,14,26,47.8,0.0
+Maternity,4,Thursday,15,24,60.4,0.0
+Maternity,4,Thursday,16,21,59.7,0.0
+Maternity,4,Thursday,17,13,50.9,0.0
+Maternity,4,Thursday,18,13,49.0,0.0
+Maternity,4,Thursday,19,10,47.6,0.0
+Maternity,4,Thursday,20,14,50.6,0.0
+Maternity,4,Thursday,21,3,39.7,0.0
+Maternity,4,Thursday,22,6,34.6,0.0
+Maternity,4,Thursday,23,2,33.7,0.0
+Maternity,5,Friday,0,3,28.6,0.0
+Maternity,5,Friday,1,3,44.1,0.0
+Maternity,5,Friday,2,3,49.0,0.0
+Maternity,5,Friday,3,3,48.7,0.0
+Maternity,5,Friday,4,3,39.9,0.0
+Maternity,5,Friday,5,4,74.4,0.0
+Maternity,5,Friday,6,13,47.6,0.0
+Maternity,5,Friday,7,34,65.6,0.0
+Maternity,5,Friday,8,39,54.8,0.0
+Maternity,5,Friday,9,51,45.7,0.0
+Maternity,5,Friday,10,37,44.4,0.0
+Maternity,5,Friday,11,36,49.4,0.0
+Maternity,5,Friday,12,31,52.9,0.0
+Maternity,5,Friday,13,21,50.2,0.0
+Maternity,5,Friday,14,28,44.4,0.0
+Maternity,5,Friday,15,30,54.3,0.0
+Maternity,5,Friday,16,19,39.3,0.0
+Maternity,5,Friday,17,17,45.6,0.0
+Maternity,5,Friday,18,18,59.2,0.0
+Maternity,5,Friday,19,11,74.3,0.0
+Maternity,5,Friday,20,9,58.0,0.0
+Maternity,5,Friday,21,5,64.5,0.0
+Maternity,5,Friday,22,3,60.7,0.0
+Maternity,5,Friday,23,3,81.6,0.0
+Maternity,6,Saturday,0,3,19.1,0.0
+Maternity,6,Saturday,1,1,27.4,0.0
+Maternity,6,Saturday,2,3,35.5,0.0
+Maternity,6,Saturday,3,4,55.2,0.0
+Maternity,6,Saturday,4,4,61.6,0.0
+Maternity,6,Saturday,5,6,34.2,0.0
+Maternity,6,Saturday,6,6,52.1,0.0
+Maternity,6,Saturday,7,26,53.8,0.0
+Maternity,6,Saturday,8,32,57.5,0.0
+Maternity,6,Saturday,9,36,52.1,0.0
+Maternity,6,Saturday,10,29,45.2,0.0
+Maternity,6,Saturday,11,26,47.2,0.0
+Maternity,6,Saturday,12,25,52.2,0.0
+Maternity,6,Saturday,13,23,49.6,0.0
+Maternity,6,Saturday,14,23,46.1,0.0
+Maternity,6,Saturday,15,23,49.8,0.0
+Maternity,6,Saturday,16,20,41.6,0.0
+Maternity,6,Saturday,17,24,50.4,0.0
+Maternity,6,Saturday,18,10,47.5,0.0
+Maternity,6,Saturday,19,5,53.6,0.0
+Maternity,6,Saturday,20,7,49.8,0.0
+Maternity,6,Saturday,21,4,44.8,0.0
+Maternity,6,Saturday,22,1,56.4,0.0
+Maternity,6,Saturday,23,2,63.1,0.0
+Maternity,7,Sunday,0,2,225.9,0.0
+Maternity,7,Sunday,1,6,78.1,0.0
+Maternity,7,Sunday,2,3,67.0,0.0
+Maternity,7,Sunday,3,3,85.7,0.0
+Maternity,7,Sunday,4,2,40.9,0.0
+Maternity,7,Sunday,5,6,25.8,0.0
+Maternity,7,Sunday,6,12,62.8,0.0
+Maternity,7,Sunday,7,27,60.3,0.0
+Maternity,7,Sunday,8,27,50.1,0.0
+Maternity,7,Sunday,9,36,59.6,0.0
+Maternity,7,Sunday,10,30,54.0,0.0
+Maternity,7,Sunday,11,27,41.3,0.0
+Maternity,7,Sunday,12,19,50.1,0.0
+Maternity,7,Sunday,13,28,47.1,0.0
+Maternity,7,Sunday,14,18,38.2,0.0
+Maternity,7,Sunday,15,22,53.8,0.0
+Maternity,7,Sunday,16,13,55.0,0.0
+Maternity,7,Sunday,17,14,41.6,0.0
+Maternity,7,Sunday,18,15,46.8,0.0
+Maternity,7,Sunday,19,10,49.1,0.0
+Maternity,7,Sunday,20,2,66.3,0.0
+Maternity,7,Sunday,21,5,64.3,0.0
+Maternity,7,Sunday,22,3,52.2,0.0
+Maternity,7,Sunday,23,3,45.4,0.0
+Outpatient Clinic,1,Monday,7,28,108.1,14.3
+Outpatient Clinic,1,Monday,8,60,108.5,13.3
+Outpatient Clinic,1,Monday,9,78,120.4,15.4
+Outpatient Clinic,1,Monday,10,76,98.1,10.5
+Outpatient Clinic,1,Monday,11,56,92.3,7.1
+Outpatient Clinic,1,Monday,12,49,104.4,14.3
+Outpatient Clinic,1,Monday,13,68,102.9,11.8
+Outpatient Clinic,1,Monday,14,56,91.4,7.1
+Outpatient Clinic,1,Monday,15,23,103.8,4.3
+Outpatient Clinic,1,Monday,16,8,111.1,12.5
+Outpatient Clinic,2,Tuesday,7,23,103.2,17.4
+Outpatient Clinic,2,Tuesday,8,59,86.2,8.5
+Outpatient Clinic,2,Tuesday,9,95,99.0,8.4
+Outpatient Clinic,2,Tuesday,10,88,112.2,17.0
+Outpatient Clinic,2,Tuesday,11,65,105.0,9.2
+Outpatient Clinic,2,Tuesday,12,65,97.0,10.8
+Outpatient Clinic,2,Tuesday,13,56,91.8,7.1
+Outpatient Clinic,2,Tuesday,14,50,107.9,8.0
+Outpatient Clinic,2,Tuesday,15,35,100.0,11.4
+Outpatient Clinic,2,Tuesday,16,6,130.4,16.7
+Outpatient Clinic,3,Wednesday,7,24,102.8,12.5
+Outpatient Clinic,3,Wednesday,8,66,97.5,9.1
+Outpatient Clinic,3,Wednesday,9,81,100.5,12.3
+Outpatient Clinic,3,Wednesday,10,85,95.7,7.1
+Outpatient Clinic,3,Wednesday,11,74,102.0,12.2
+Outpatient Clinic,3,Wednesday,12,48,91.9,6.3
+Outpatient Clinic,3,Wednesday,13,60,104.9,15.0
+Outpatient Clinic,3,Wednesday,14,54,111.7,11.1
+Outpatient Clinic,3,Wednesday,15,27,83.3,7.4
+Outpatient Clinic,3,Wednesday,16,11,103.1,9.1
+Outpatient Clinic,4,Thursday,7,24,122.4,12.5
+Outpatient Clinic,4,Thursday,8,59,104.9,13.6
+Outpatient Clinic,4,Thursday,9,67,118.3,16.4
+Outpatient Clinic,4,Thursday,10,76,94.2,5.3
+Outpatient Clinic,4,Thursday,11,53,96.5,5.7
+Outpatient Clinic,4,Thursday,12,50,98.2,6.0
+Outpatient Clinic,4,Thursday,13,63,129.9,14.3
+Outpatient Clinic,4,Thursday,14,36,84.5,8.3
+Outpatient Clinic,4,Thursday,15,20,89.1,10.0
+Outpatient Clinic,4,Thursday,16,9,110.1,22.2
+Outpatient Clinic,5,Friday,7,30,96.5,10.0
+Outpatient Clinic,5,Friday,8,52,100.5,9.6
+Outpatient Clinic,5,Friday,9,68,110.8,14.7
+Outpatient Clinic,5,Friday,10,74,89.6,8.1
+Outpatient Clinic,5,Friday,11,57,124.8,17.5
+Outpatient Clinic,5,Friday,12,63,91.1,3.2
+Outpatient Clinic,5,Friday,13,52,88.0,9.6
+Outpatient Clinic,5,Friday,14,39,95.7,15.4
+Outpatient Clinic,5,Friday,15,20,103.4,15.0
+Outpatient Clinic,5,Friday,16,9,65.2,0.0
+Outpatient Clinic,6,Saturday,7,24,100.6,8.3
+Outpatient Clinic,6,Saturday,8,37,94.5,13.5
+Outpatient Clinic,6,Saturday,9,62,97.9,6.5
+Outpatient Clinic,6,Saturday,10,60,101.5,11.7
+Outpatient Clinic,6,Saturday,11,46,109.7,13.0
+Outpatient Clinic,6,Saturday,12,39,95.0,2.6
+Outpatient Clinic,6,Saturday,13,48,110.3,14.6
+Outpatient Clinic,6,Saturday,14,45,102.0,8.9
+Outpatient Clinic,6,Saturday,15,22,103.9,13.6
+Outpatient Clinic,6,Saturday,16,7,90.4,28.6
+Outpatient Clinic,7,Sunday,7,19,119.3,5.3
+Outpatient Clinic,7,Sunday,8,51,93.6,5.9
+Outpatient Clinic,7,Sunday,9,67,87.3,6.0
+Outpatient Clinic,7,Sunday,10,61,102.4,9.8
+Outpatient Clinic,7,Sunday,11,48,95.3,6.3
+Outpatient Clinic,7,Sunday,12,53,106.3,15.1
+Outpatient Clinic,7,Sunday,13,35,81.5,5.7
+Outpatient Clinic,7,Sunday,14,51,126.8,17.6
+Outpatient Clinic,7,Sunday,15,26,94.0,3.8
+Outpatient Clinic,7,Sunday,16,8,126.8,25.0
+Paediatrics,1,Monday,0,3,48.1,0.0
+Paediatrics,1,Monday,1,6,69.3,0.0
+Paediatrics,1,Monday,2,4,36.7,0.0
+Paediatrics,1,Monday,3,1,30.8,0.0
+Paediatrics,1,Monday,4,7,63.5,0.0
+Paediatrics,1,Monday,5,8,32.1,0.0
+Paediatrics,1,Monday,6,20,74.0,5.0
+Paediatrics,1,Monday,7,32,45.4,0.0
+Paediatrics,1,Monday,8,54,62.1,0.0
+Paediatrics,1,Monday,9,56,67.1,0.0
+Paediatrics,1,Monday,10,69,48.2,0.0
+Paediatrics,1,Monday,11,44,50.2,0.0
+Paediatrics,1,Monday,12,48,50.0,0.0
+Paediatrics,1,Monday,13,32,51.7,0.0
+Paediatrics,1,Monday,14,24,44.8,0.0
+Paediatrics,1,Monday,15,34,95.3,2.9
+Paediatrics,1,Monday,16,25,80.6,4.0
+Paediatrics,1,Monday,17,24,57.7,0.0
+Paediatrics,1,Monday,18,26,46.8,0.0
+Paediatrics,1,Monday,19,17,53.4,0.0
+Paediatrics,1,Monday,20,8,63.2,0.0
+Paediatrics,1,Monday,21,3,46.9,0.0
+Paediatrics,1,Monday,22,3,60.6,0.0
+Paediatrics,1,Monday,23,2,107.3,0.0
+Paediatrics,2,Tuesday,0,5,26.2,0.0
+Paediatrics,2,Tuesday,1,3,49.7,0.0
+Paediatrics,2,Tuesday,2,8,39.3,0.0
+Paediatrics,2,Tuesday,4,3,41.7,0.0
+Paediatrics,2,Tuesday,5,9,59.6,0.0
+Paediatrics,2,Tuesday,6,19,55.1,0.0
+Paediatrics,2,Tuesday,7,35,60.9,0.0
+Paediatrics,2,Tuesday,8,57,57.4,0.0
+Paediatrics,2,Tuesday,9,56,70.6,1.8
+Paediatrics,2,Tuesday,10,67,54.5,0.0
+Paediatrics,2,Tuesday,11,41,50.6,0.0
+Paediatrics,2,Tuesday,12,29,70.3,0.0
+Paediatrics,2,Tuesday,13,36,54.3,0.0
+Paediatrics,2,Tuesday,14,44,56.1,0.0
+Paediatrics,2,Tuesday,15,37,48.2,0.0
+Paediatrics,2,Tuesday,16,35,56.9,0.0
+Paediatrics,2,Tuesday,17,27,44.2,0.0
+Paediatrics,2,Tuesday,18,14,59.2,0.0
+Paediatrics,2,Tuesday,19,19,95.5,0.0
+Paediatrics,2,Tuesday,20,9,77.9,0.0
+Paediatrics,2,Tuesday,21,7,60.2,0.0
+Paediatrics,2,Tuesday,22,4,58.1,0.0
+Paediatrics,2,Tuesday,23,6,39.6,0.0
+Paediatrics,3,Wednesday,0,3,37.9,0.0
+Paediatrics,3,Wednesday,1,2,33.2,0.0
+Paediatrics,3,Wednesday,2,1,20.7,0.0
+Paediatrics,3,Wednesday,3,3,20.6,0.0
+Paediatrics,3,Wednesday,4,1,15.5,0.0
+Paediatrics,3,Wednesday,5,16,55.0,0.0
+Paediatrics,3,Wednesday,6,21,61.4,0.0
+Paediatrics,3,Wednesday,7,25,51.5,0.0
+Paediatrics,3,Wednesday,8,58,65.5,3.4
+Paediatrics,3,Wednesday,9,54,55.4,0.0
+Paediatrics,3,Wednesday,10,61,56.1,1.6
+Paediatrics,3,Wednesday,11,53,54.5,0.0
+Paediatrics,3,Wednesday,12,38,78.5,2.6
+Paediatrics,3,Wednesday,13,33,41.5,0.0
+Paediatrics,3,Wednesday,14,48,63.3,0.0
+Paediatrics,3,Wednesday,15,28,43.7,0.0
+Paediatrics,3,Wednesday,16,32,68.6,0.0
+Paediatrics,3,Wednesday,17,21,50.0,0.0
+Paediatrics,3,Wednesday,18,14,50.8,0.0
+Paediatrics,3,Wednesday,19,12,56.4,0.0
+Paediatrics,3,Wednesday,20,7,41.1,0.0
+Paediatrics,3,Wednesday,21,7,61.5,0.0
+Paediatrics,3,Wednesday,22,6,57.4,0.0
+Paediatrics,3,Wednesday,23,3,58.8,0.0
+Paediatrics,4,Thursday,0,7,49.4,0.0
+Paediatrics,4,Thursday,1,3,34.2,0.0
+Paediatrics,4,Thursday,2,4,69.9,0.0
+Paediatrics,4,Thursday,3,5,58.0,0.0
+Paediatrics,4,Thursday,4,3,32.1,0.0
+Paediatrics,4,Thursday,5,6,46.6,0.0
+Paediatrics,4,Thursday,6,14,41.8,0.0
+Paediatrics,4,Thursday,7,41,47.0,0.0
+Paediatrics,4,Thursday,8,39,51.9,0.0
+Paediatrics,4,Thursday,9,62,48.9,0.0
+Paediatrics,4,Thursday,10,52,39.5,0.0
+Paediatrics,4,Thursday,11,31,45.7,0.0
+Paediatrics,4,Thursday,12,50,45.8,0.0
+Paediatrics,4,Thursday,13,27,70.5,0.0
+Paediatrics,4,Thursday,14,33,63.9,0.0
+Paediatrics,4,Thursday,15,36,61.2,0.0
+Paediatrics,4,Thursday,16,24,55.9,0.0
+Paediatrics,4,Thursday,17,18,56.9,0.0
+Paediatrics,4,Thursday,18,24,67.4,0.0
+Paediatrics,4,Thursday,19,13,87.0,7.7
+Paediatrics,4,Thursday,20,12,51.4,0.0
+Paediatrics,4,Thursday,21,4,47.5,0.0
+Paediatrics,4,Thursday,22,11,54.9,0.0
+Paediatrics,4,Thursday,23,2,47.7,0.0
+Paediatrics,5,Friday,0,6,48.8,0.0
+Paediatrics,5,Friday,1,5,51.2,0.0
+Paediatrics,5,Friday,2,6,60.9,0.0
+Paediatrics,5,Friday,3,6,67.4,0.0
+Paediatrics,5,Friday,4,5,73.4,0.0
+Paediatrics,5,Friday,5,13,35.9,0.0
+Paediatrics,5,Friday,6,19,64.1,0.0
+Paediatrics,5,Friday,7,38,59.4,0.0
+Paediatrics,5,Friday,8,45,46.4,0.0
+Paediatrics,5,Friday,9,53,46.7,0.0
+Paediatrics,5,Friday,10,68,64.7,0.0
+Paediatrics,5,Friday,11,42,56.5,2.4
+Paediatrics,5,Friday,12,58,49.0,0.0
+Paediatrics,5,Friday,13,38,48.4,0.0
+Paediatrics,5,Friday,14,37,54.1,0.0
+Paediatrics,5,Friday,15,30,47.7,0.0
+Paediatrics,5,Friday,16,22,56.3,0.0
+Paediatrics,5,Friday,17,10,56.9,0.0
+Paediatrics,5,Friday,18,15,58.2,0.0
+Paediatrics,5,Friday,19,13,46.0,0.0
+Paediatrics,5,Friday,20,11,58.9,0.0
+Paediatrics,5,Friday,21,6,39.2,0.0
+Paediatrics,5,Friday,22,10,56.1,0.0
+Paediatrics,5,Friday,23,7,81.5,0.0
+Paediatrics,6,Saturday,0,7,52.6,0.0
+Paediatrics,6,Saturday,1,3,50.2,0.0
+Paediatrics,6,Saturday,2,7,58.9,0.0
+Paediatrics,6,Saturday,3,4,93.9,0.0
+Paediatrics,6,Saturday,4,7,51.1,0.0
+Paediatrics,6,Saturday,5,4,29.7,0.0
+Paediatrics,6,Saturday,6,22,58.1,0.0
+Paediatrics,6,Saturday,7,27,51.2,0.0
+Paediatrics,6,Saturday,8,51,64.2,2.0
+Paediatrics,6,Saturday,9,50,56.1,0.0
+Paediatrics,6,Saturday,10,43,57.1,0.0
+Paediatrics,6,Saturday,11,29,48.2,0.0
+Paediatrics,6,Saturday,12,40,51.3,0.0
+Paediatrics,6,Saturday,13,26,54.3,0.0
+Paediatrics,6,Saturday,14,20,78.4,5.0
+Paediatrics,6,Saturday,15,28,47.9,0.0
+Paediatrics,6,Saturday,16,29,46.4,0.0
+Paediatrics,6,Saturday,17,15,77.4,0.0
+Paediatrics,6,Saturday,18,13,52.5,0.0
+Paediatrics,6,Saturday,19,8,37.9,0.0
+Paediatrics,6,Saturday,20,8,55.0,0.0
+Paediatrics,6,Saturday,21,2,52.1,0.0
+Paediatrics,6,Saturday,22,7,28.7,0.0
+Paediatrics,6,Saturday,23,4,67.9,0.0
+Paediatrics,7,Sunday,0,4,72.3,0.0
+Paediatrics,7,Sunday,1,5,28.6,0.0
+Paediatrics,7,Sunday,2,3,33.8,0.0
+Paediatrics,7,Sunday,3,5,37.0,0.0
+Paediatrics,7,Sunday,4,3,69.1,0.0
+Paediatrics,7,Sunday,5,11,52.4,0.0
+Paediatrics,7,Sunday,6,21,49.2,0.0
+Paediatrics,7,Sunday,7,29,54.4,0.0
+Paediatrics,7,Sunday,8,43,50.9,0.0
+Paediatrics,7,Sunday,9,49,54.1,0.0
+Paediatrics,7,Sunday,10,47,53.0,0.0
+Paediatrics,7,Sunday,11,31,51.7,0.0
+Paediatrics,7,Sunday,12,29,70.2,3.4
+Paediatrics,7,Sunday,13,33,69.2,0.0
+Paediatrics,7,Sunday,14,28,53.4,0.0
+Paediatrics,7,Sunday,15,27,55.5,0.0
+Paediatrics,7,Sunday,16,28,51.1,0.0
+Paediatrics,7,Sunday,17,16,61.5,0.0
+Paediatrics,7,Sunday,18,14,74.9,0.0
+Paediatrics,7,Sunday,19,10,51.0,0.0
+Paediatrics,7,Sunday,20,8,38.6,0.0
+Paediatrics,7,Sunday,21,3,20.1,0.0
+Paediatrics,7,Sunday,22,4,63.4,0.0
+Paediatrics,7,Sunday,23,2,102.4,0.0
+Radiology,1,Monday,0,2,131.4,50.0
+Radiology,1,Monday,1,4,117.8,25.0
+Radiology,1,Monday,2,5,61.8,20.0
+Radiology,1,Monday,3,1,70.4,0.0
+Radiology,1,Monday,4,3,87.6,33.3
+Radiology,1,Monday,5,6,47.7,0.0
+Radiology,1,Monday,6,15,64.8,13.3
+Radiology,1,Monday,7,42,89.3,31.0
+Radiology,1,Monday,8,44,82.2,15.9
+Radiology,1,Monday,9,61,93.1,26.2
+Radiology,1,Monday,10,61,71.3,16.4
+Radiology,1,Monday,11,48,75.3,12.5
+Radiology,1,Monday,12,29,61.8,10.3
+Radiology,1,Monday,13,35,72.7,20.0
+Radiology,1,Monday,14,38,82.2,21.1
+Radiology,1,Monday,15,25,82.3,20.0
+Radiology,1,Monday,16,32,78.1,21.9
+Radiology,1,Monday,17,20,58.7,20.0
+Radiology,1,Monday,18,14,77.3,7.1
+Radiology,1,Monday,19,16,86.7,31.3
+Radiology,1,Monday,20,9,129.0,44.4
+Radiology,1,Monday,21,3,57.0,0.0
+Radiology,1,Monday,22,10,90.7,20.0
+Radiology,1,Monday,23,1,80.5,0.0
+Radiology,2,Tuesday,0,5,150.0,20.0
+Radiology,2,Tuesday,1,7,78.8,14.3
+Radiology,2,Tuesday,2,2,30.6,0.0
+Radiology,2,Tuesday,3,1,45.1,0.0
+Radiology,2,Tuesday,4,2,121.5,50.0
+Radiology,2,Tuesday,5,6,53.4,0.0
+Radiology,2,Tuesday,6,14,64.4,7.1
+Radiology,2,Tuesday,7,27,97.5,29.6
+Radiology,2,Tuesday,8,51,68.6,9.8
+Radiology,2,Tuesday,9,58,69.9,15.5
+Radiology,2,Tuesday,10,44,64.9,11.4
+Radiology,2,Tuesday,11,44,84.7,20.5
+Radiology,2,Tuesday,12,35,94.8,22.9
+Radiology,2,Tuesday,13,26,101.2,23.1
+Radiology,2,Tuesday,14,26,66.7,11.5
+Radiology,2,Tuesday,15,35,58.2,5.7
+Radiology,2,Tuesday,16,28,95.3,28.6
+Radiology,2,Tuesday,17,22,73.8,18.2
+Radiology,2,Tuesday,18,15,85.5,13.3
+Radiology,2,Tuesday,19,20,77.2,15.0
+Radiology,2,Tuesday,20,14,69.0,21.4
+Radiology,2,Tuesday,21,6,58.6,16.7
+Radiology,2,Tuesday,22,1,73.3,0.0
+Radiology,2,Tuesday,23,5,85.7,40.0
+Radiology,3,Wednesday,0,2,40.3,0.0
+Radiology,3,Wednesday,1,3,73.1,0.0
+Radiology,3,Wednesday,2,6,95.5,33.3
+Radiology,3,Wednesday,3,3,52.1,0.0
+Radiology,3,Wednesday,4,4,132.0,50.0
+Radiology,3,Wednesday,5,6,74.3,16.7
+Radiology,3,Wednesday,6,21,83.3,23.8
+Radiology,3,Wednesday,7,28,75.9,14.3
+Radiology,3,Wednesday,8,37,71.7,10.8
+Radiology,3,Wednesday,9,39,78.7,17.9
+Radiology,3,Wednesday,10,47,73.1,10.6
+Radiology,3,Wednesday,11,37,92.1,27.0
+Radiology,3,Wednesday,12,40,62.5,7.5
+Radiology,3,Wednesday,13,28,71.1,10.7
+Radiology,3,Wednesday,14,41,86.6,24.4
+Radiology,3,Wednesday,15,17,98.4,17.6
+Radiology,3,Wednesday,16,14,92.4,28.6
+Radiology,3,Wednesday,17,12,67.1,16.7
+Radiology,3,Wednesday,18,20,78.3,20.0
+Radiology,3,Wednesday,19,13,82.1,15.4
+Radiology,3,Wednesday,20,11,76.1,18.2
+Radiology,3,Wednesday,21,5,129.4,40.0
+Radiology,3,Wednesday,22,1,100.9,0.0
+Radiology,3,Wednesday,23,3,175.6,66.7
+Radiology,4,Thursday,0,1,31.6,0.0
+Radiology,4,Thursday,1,4,128.5,50.0
+Radiology,4,Thursday,2,5,98.4,20.0
+Radiology,4,Thursday,3,7,172.5,57.1
+Radiology,4,Thursday,4,6,68.3,16.7
+Radiology,4,Thursday,5,11,74.9,9.1
+Radiology,4,Thursday,6,14,101.7,35.7
+Radiology,4,Thursday,7,30,88.2,23.3
+Radiology,4,Thursday,8,56,79.0,19.6
+Radiology,4,Thursday,9,61,86.3,19.7
+Radiology,4,Thursday,10,44,79.8,20.5
+Radiology,4,Thursday,11,41,74.1,17.1
+Radiology,4,Thursday,12,38,78.8,21.1
+Radiology,4,Thursday,13,31,83.3,25.8
+Radiology,4,Thursday,14,26,88.8,23.1
+Radiology,4,Thursday,15,30,55.9,10.0
+Radiology,4,Thursday,16,30,68.3,16.7
+Radiology,4,Thursday,17,26,97.2,19.2
+Radiology,4,Thursday,18,15,64.3,13.3
+Radiology,4,Thursday,19,15,65.8,20.0
+Radiology,4,Thursday,20,5,93.2,20.0
+Radiology,4,Thursday,21,5,104.2,40.0
+Radiology,4,Thursday,22,12,73.0,16.7
+Radiology,4,Thursday,23,4,74.3,25.0
+Radiology,5,Friday,0,7,105.2,42.9
+Radiology,5,Friday,1,6,176.1,33.3
+Radiology,5,Friday,2,2,150.4,50.0
+Radiology,5,Friday,3,1,72.2,0.0
+Radiology,5,Friday,4,2,39.2,0.0
+Radiology,5,Friday,5,5,81.2,20.0
+Radiology,5,Friday,6,17,66.4,11.8
+Radiology,5,Friday,7,25,81.5,28.0
+Radiology,5,Friday,8,62,83.4,24.2
+Radiology,5,Friday,9,45,95.6,22.2
+Radiology,5,Friday,10,54,79.7,22.2
+Radiology,5,Friday,11,51,95.2,23.5
+Radiology,5,Friday,12,36,76.0,19.4
+Radiology,5,Friday,13,34,104.7,26.5
+Radiology,5,Friday,14,35,82.7,22.9
+Radiology,5,Friday,15,27,92.9,14.8
+Radiology,5,Friday,16,18,103.4,33.3
+Radiology,5,Friday,17,21,73.7,14.3
+Radiology,5,Friday,18,18,89.9,27.8
+Radiology,5,Friday,19,14,120.1,42.9
+Radiology,5,Friday,20,8,49.8,0.0
+Radiology,5,Friday,21,1,41.3,0.0
+Radiology,5,Friday,22,6,49.7,0.0
+Radiology,5,Friday,23,5,65.1,20.0
+Radiology,6,Saturday,0,3,131.7,66.7
+Radiology,6,Saturday,1,4,80.0,50.0
+Radiology,6,Saturday,2,3,83.5,33.3
+Radiology,6,Saturday,3,3,157.3,66.7
+Radiology,6,Saturday,4,2,69.3,0.0
+Radiology,6,Saturday,5,8,65.9,25.0
+Radiology,6,Saturday,6,16,84.4,18.8
+Radiology,6,Saturday,7,19,90.3,26.3
+Radiology,6,Saturday,8,45,82.2,24.4
+Radiology,6,Saturday,9,44,78.5,15.9
+Radiology,6,Saturday,10,30,88.1,20.0
+Radiology,6,Saturday,11,22,71.5,13.6
+Radiology,6,Saturday,12,28,101.3,25.0
+Radiology,6,Saturday,13,25,73.5,8.0
+Radiology,6,Saturday,14,26,80.1,19.2
+Radiology,6,Saturday,15,19,91.2,15.8
+Radiology,6,Saturday,16,24,109.2,29.2
+Radiology,6,Saturday,17,27,74.0,11.1
+Radiology,6,Saturday,18,16,80.2,18.8
+Radiology,6,Saturday,19,11,92.6,18.2
+Radiology,6,Saturday,20,6,124.7,33.3
+Radiology,6,Saturday,21,1,158.7,100.0
+Radiology,6,Saturday,22,4,41.5,0.0
+Radiology,6,Saturday,23,3,114.0,33.3
+Radiology,7,Sunday,1,2,131.2,50.0
+Radiology,7,Sunday,2,2,170.0,50.0
+Radiology,7,Sunday,3,3,120.1,33.3
+Radiology,7,Sunday,4,2,84.4,0.0
+Radiology,7,Sunday,5,9,69.7,0.0
+Radiology,7,Sunday,6,17,62.3,5.9
+Radiology,7,Sunday,7,23,67.6,13.0
+Radiology,7,Sunday,8,36,84.9,16.7
+Radiology,7,Sunday,9,31,81.2,16.1
+Radiology,7,Sunday,10,38,70.2,15.8
+Radiology,7,Sunday,11,24,64.5,16.7
+Radiology,7,Sunday,12,26,78.0,11.5
+Radiology,7,Sunday,13,20,79.7,20.0
+Radiology,7,Sunday,14,26,103.2,26.9
+Radiology,7,Sunday,15,30,79.4,23.3
+Radiology,7,Sunday,16,17,104.8,35.3
+Radiology,7,Sunday,17,15,67.8,20.0
+Radiology,7,Sunday,18,7,75.4,14.3
+Radiology,7,Sunday,19,7,55.2,14.3
+Radiology,7,Sunday,20,7,108.5,28.6
+Radiology,7,Sunday,21,3,100.0,33.3
+Radiology,7,Sunday,22,2,140.5,100.0
+Radiology,7,Sunday,23,3,75.7,0.0
+Surgical Ward,1,Monday,5,4,100.1,0.0
+Surgical Ward,1,Monday,6,71,57.7,0.0
+Surgical Ward,1,Monday,7,119,68.5,0.0
+Surgical Ward,1,Monday,8,141,61.4,0.0
+Surgical Ward,1,Monday,9,148,60.9,0.0
+Surgical Ward,1,Monday,10,147,68.4,0.0
+Surgical Ward,1,Monday,11,96,71.8,0.0
+Surgical Ward,1,Monday,12,55,65.6,0.0
+Surgical Ward,1,Monday,13,32,61.6,0.0
+Surgical Ward,1,Monday,14,18,54.4,0.0
+Surgical Ward,1,Monday,15,6,55.3,0.0
+Surgical Ward,2,Tuesday,5,8,57.6,0.0
+Surgical Ward,2,Tuesday,6,80,58.2,0.0
+Surgical Ward,2,Tuesday,7,134,68.9,0.7
+Surgical Ward,2,Tuesday,8,141,69.2,0.7
+Surgical Ward,2,Tuesday,9,148,68.2,0.0
+Surgical Ward,2,Tuesday,10,139,58.1,0.0
+Surgical Ward,2,Tuesday,11,71,72.7,0.0
+Surgical Ward,2,Tuesday,12,81,58.0,0.0
+Surgical Ward,2,Tuesday,13,42,55.8,0.0
+Surgical Ward,2,Tuesday,14,19,43.1,0.0
+Surgical Ward,2,Tuesday,15,9,71.1,0.0
+Surgical Ward,3,Wednesday,5,14,74.0,0.0
+Surgical Ward,3,Wednesday,6,63,64.7,0.0
+Surgical Ward,3,Wednesday,7,140,64.5,0.0
+Surgical Ward,3,Wednesday,8,148,72.3,0.7
+Surgical Ward,3,Wednesday,9,152,55.7,0.0
+Surgical Ward,3,Wednesday,10,107,54.9,0.0
+Surgical Ward,3,Wednesday,11,100,57.7,0.0
+Surgical Ward,3,Wednesday,12,68,63.9,0.0
+Surgical Ward,3,Wednesday,13,37,62.8,0.0
+Surgical Ward,3,Wednesday,14,28,73.2,0.0
+Surgical Ward,3,Wednesday,15,8,52.7,0.0
+Surgical Ward,4,Thursday,5,8,70.9,0.0
+Surgical Ward,4,Thursday,6,72,62.8,0.0
+Surgical Ward,4,Thursday,7,121,67.8,0.8
+Surgical Ward,4,Thursday,8,154,63.1,0.6
+Surgical Ward,4,Thursday,9,153,57.6,0.0
+Surgical Ward,4,Thursday,10,115,55.5,0.0
+Surgical Ward,4,Thursday,11,83,60.6,0.0
+Surgical Ward,4,Thursday,12,85,61.3,0.0
+Surgical Ward,4,Thursday,13,47,59.7,0.0
+Surgical Ward,4,Thursday,14,28,58.7,0.0
+Surgical Ward,4,Thursday,15,6,60.3,0.0
+Surgical Ward,5,Friday,5,10,55.8,0.0
+Surgical Ward,5,Friday,6,59,65.3,0.0
+Surgical Ward,5,Friday,7,128,62.3,0.0
+Surgical Ward,5,Friday,8,137,54.8,0.0
+Surgical Ward,5,Friday,9,142,57.9,0.0
+Surgical Ward,5,Friday,10,120,56.0,0.0
+Surgical Ward,5,Friday,11,84,67.6,0.0
+Surgical Ward,5,Friday,12,67,62.8,0.0
+Surgical Ward,5,Friday,13,28,75.4,0.0
+Surgical Ward,5,Friday,14,20,51.0,0.0
+Surgical Ward,5,Friday,15,4,64.5,0.0
+Surgical Ward,6,Saturday,5,7,65.3,0.0
+Surgical Ward,6,Saturday,6,67,60.7,0.0
+Surgical Ward,6,Saturday,7,102,61.4,0.0
+Surgical Ward,6,Saturday,8,116,61.2,0.0
+Surgical Ward,6,Saturday,9,105,68.4,0.0
+Surgical Ward,6,Saturday,10,103,68.2,0.0
+Surgical Ward,6,Saturday,11,74,58.2,0.0
+Surgical Ward,6,Saturday,12,50,68.1,2.0
+Surgical Ward,6,Saturday,13,25,57.5,0.0
+Surgical Ward,6,Saturday,14,25,65.3,0.0
+Surgical Ward,6,Saturday,15,5,55.6,0.0
+Surgical Ward,7,Sunday,5,10,52.5,0.0
+Surgical Ward,7,Sunday,6,55,69.3,0.0
+Surgical Ward,7,Sunday,7,107,57.7,0.0
+Surgical Ward,7,Sunday,8,121,57.6,0.0
+Surgical Ward,7,Sunday,9,140,60.5,0.0
+Surgical Ward,7,Sunday,10,103,61.6,0.0
+Surgical Ward,7,Sunday,11,75,64.1,0.0
+Surgical Ward,7,Sunday,12,56,61.6,0.0
+Surgical Ward,7,Sunday,13,20,56.1,0.0
+Surgical Ward,7,Sunday,14,28,59.5,0.0
+Surgical Ward,7,Sunday,15,9,64.6,0.0

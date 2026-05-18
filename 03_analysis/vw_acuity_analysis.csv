@@ -1,0 +1,43 @@
+dept_name,acuity_level,patient_count,avg_wait_mins,median_wait_mins,avg_los_hrs,breach_rate_pct,comorbidity_pct
+Accident & Emergency,P1,655,13.0,9.3,99.07,0.0,28.4
+Accident & Emergency,P2,2644,27.5,20.3,107.89,0.0,33.1
+Accident & Emergency,P3,5186,49.9,35.9,103.65,0.8,30.9
+Accident & Emergency,P4,3268,68.9,50.6,107.24,2.6,31.5
+Accident & Emergency,P5,1352,93.0,63.9,107.25,6.4,32.0
+Cardiology,P1,452,15.3,12.2,30.01,0.0,28.8
+Cardiology,P2,1421,33.6,26.8,29.19,0.0,31.0
+Cardiology,P3,1910,63.0,49.4,29.27,0.3,30.1
+Cardiology,P4,741,89.9,71.3,30.28,0.9,33.2
+Cardiology,P5,231,111.3,81.0,29.99,3.5,27.3
+General Medicine,P1,200,18.4,15.0,33.87,0.0,30.5
+General Medicine,P2,1251,40.2,31.9,37.65,0.0,31.3
+General Medicine,P3,3777,78.4,60.8,36.25,0.3,30.7
+General Medicine,P4,2598,106.4,84.3,35.98,0.4,31.2
+General Medicine,P5,671,137.5,112.3,35.69,1.5,28.2
+ICU,P1,1105,3.6,3.0,96.2,0.0,31.6
+ICU,P2,691,7.8,6.6,93.07,0.0,31.4
+ICU,P3,111,16.3,13.2,116.58,0.9,36.9
+Maternity,P1,32,10.6,9.8,16.64,0.0,34.4
+Maternity,P2,115,22.9,19.2,15.23,0.0,38.3
+Maternity,P3,845,40.2,34.2,16.1,0.0,30.9
+Maternity,P4,1419,55.0,45.6,15.26,0.0,31.3
+Maternity,P5,391,72.8,61.9,15.28,0.0,28.4
+Outpatient Clinic,P2,181,47.0,39.1,5.44,0.6,37.0
+Outpatient Clinic,P3,1043,80.8,68.0,5.37,4.4,32.5
+Outpatient Clinic,P4,1598,110.2,90.7,5.23,13.1,32.8
+Outpatient Clinic,P5,482,138.8,116.4,5.16,19.1,31.1
+Paediatrics,P1,129,13.8,11.0,24.49,0.0,29.5
+Paediatrics,P2,636,28.9,22.3,23.93,0.0,32.1
+Paediatrics,P3,1607,52.2,40.6,24.84,0.2,32.0
+Paediatrics,P4,1026,72.2,55.9,24.0,0.3,32.7
+Paediatrics,P5,260,101.8,79.9,24.59,2.7,35.0
+Radiology,P1,27,18.9,16.6,7.61,0.0,29.6
+Radiology,P2,313,37.4,28.8,7.12,3.2,30.0
+Radiology,P3,1280,69.4,55.5,7.46,12.2,31.6
+Radiology,P4,1290,96.0,74.6,7.36,25.9,30.7
+Radiology,P5,302,123.9,104.0,7.16,42.4,27.8
+Surgical Ward,P1,58,11.3,9.7,42.06,0.0,27.6
+Surgical Ward,P2,552,29.3,24.3,41.67,0.0,32.1
+Surgical Ward,P3,2292,52.4,44.3,46.01,0.0,32.6
+Surgical Ward,P4,2263,75.0,63.0,45.0,0.2,29.3
+Surgical Ward,P5,483,95.2,82.0,51.11,0.2,34.4
