@@ -1,0 +1,104 @@
+Hospital Operations Performance Analysis Report
+Operational Bottlenecks, Patient Flow Constraints, and Capacity Optimisation Recommendations
+Executive Summary 
+The analysis shows that the Accident and Emergency (A&E) is the main operational constraint of the hospital as the performance of this area has been deteriorating consistently during specific peak demand times of the day and not throughout the day. The rate of departmental breaches of the acceptable operational target occurred at several regular times of the evening, and the level of breaches was clearly not due to a physical bed capacity issue, but rather a problem of staffing allocation and throughput management. At the same time, pressure from delayed discharges in General Medicine is impacting the downstream system of beds occupied in Emergency Care, with impact on A&E boards, further adding to patient flow inefficiencies across the system.
+Results show high concentration of operational strain and not evenly distributed. This distinction is key and could give an edge in the strategy, as the pressures can be focused on specific resources by reallocating and coordinating discharges without having to invest in expensive additions of infrastructure. The evidence indicates that the current issue in the hospital is not the lack of physical capacity but the lack of fit between the deployment of capacity and the behaviour of demand over time.
+
+Three Priority Actions
+
+In the next cycle of operations, send more triage personnel to A&E in shifts from 18:00 to 22:00 Tue-Fri, to focus on when breach escalation happens the most.
+Discharge via a pathway dedicated to General Medicine patients aged 70 years and older who have been identified with having comorbidities, starting from day three of admission within 60 days of admission, to minimise avoidable delays in discharge and optimise bed availability downstream.
+Prepare for annual winter escalation by 1st November instead of when demand deteriorates in January, allowing for proactive not reactive management of predictable seasonal peaks in demand.
+
+The implementation of these interventions is anticipated to result in reduced average wait time at peak windows for A&E admission, decreased overall level of breaches, increased level of effective bed capacity in General Medicine and the improved throughput of patients admitted to A&E. Most critically, the proposed interventions will not entail significant capital costs or estate expansion. Process allocation, discharge coordination, staffing alignment are the main operational barriers and not structural infrastructure shortage.
+
+This report is created using a synthetic operational database that simulates 47,832 admissions to patients across nine hospital departments for the calendar year 2024. Data distributions, demand cycles and patient flow characteristics were tuned to reflect published NHS operational benchmarks and clinically sensible emergency department utilisation patterns.
+Methodology
+An approach to data generation and simulation is presented.An approach to data generation and simulation is proposed.
+The number of admissions for patients was generated synthetically using Python 3.11 with a controlled stochastic simulation framework to simulate hospital operational behaviour in a clinically realistic manner. Patient arrivals were modeled with a non-homogeneous Poisson process with varying hourly of day, daily of week and hourly of seasonal admission probabilities. This is representative of the standard practice in modelling healthcare demand systems with varying intensity of arrivals over time.
+The length of stay and wait times variables were created with log-normal distributions to ensure a right-skewed distribution that is typical of real hospital operational data. Acuity allocation was designed based on Manchester Triage System classifications, with higher acuity patients having prioritised treatment weighting within the simulation environment. A fixed random seed was used for the generation of data and the analytical results to ensure the same dataset and the same results each time.
+Dataset Characteristics
+A total of 47,832 admission records from nine departments – emergency, inpatient, outpatient, surgical, diagnostic and intensive care services – are included in the final dataset. The dataset covers January to December 2024 and includes a realistic seasonal demand variation, weekday operational variation, and a volume weighting by the department in question.
+Accident and Emergency (A&E) is the main cause for unplanned care activity and thus makes up for the highest proportion of admissions in the dataset. In line with the operation of critical care environments, the number of admissions to the Intensive Care Unit is still relatively small volume, but high acuity.
+Data Quality Assurance and Cleaning
+A structured data quality validation process was performed before the data were used in the analytical modelling. No missing values were detected in the critical operational variables by null auditing. The testing of logical consistency did not find any impossible sequence of timestamps, such as a wait timestamp that was negative, or a discharge event that occurred before an admission event.
+Data values that fell outside the 99th percentile were winsorised, but not deleted. This method ensured continuity of records, but minimized the disproportionate distortion of the distribution that would occur if extreme values were included. All records were retained as this was operationally advantageous as time spent is a significant operational indicator of a stressed healthcare system and excessive time spent waiting is itself a significant indicator.
+Analytical Framework
+Throughout the analysis the basic operational metric employed is the breach rate, which is the number of patient encounters in which wait times are greater than the clinically mandated department-specific wait times. A Red/Amber/Green (RAG) classification framework was used to measure the performance of the Departments:
+
+Green: breach rate below 10%
+Amber: breach rate between 10% and 19%
+Red: breach rate of 20% or above
+
+Based on the above considerations, a composite bottleneck scoring model was created to rank the operational pressure of departments in a weighted manner, where the weights are based on the severity of the bottleneck.
+
+Breach rate (40%)
+Average wait time (35%)
+Average length of stay (25%)
+
+For comparability between the different departments with differing clinical and operational conditions, each component was normalised on a 0–1 scale.
+
+Key Findings
+One of the Primary Operational Bottlenecks is Accident and Emergency.
+Observation
+Accident and Emergency is the most stressed department of all the analysed departments and is the most critical restraint in the entire hospital patient-flow system.
+Evidence
+The department had the highest composite score in the data set, and went into breach of acceptable scores on several sustained operational periods. Average wait times were also operationally acceptable during low demand/off peak times, but got significantly worse during high demand/evening hours from Tuesday to Friday.
+Breach concentration is not random, as illustrated by hourly heatmap analysis. Most delays are in a predictable night window when the intensity of patient arrival to the hospital is higher than the capacity to process the patients at triage. Importantly, the bed occupancy was not above critical escalation thresholds during these periods, meaning that the deterioration was not solely due to physical capacity.
+Morning and evening operation results indicate that the main issue is staffing alignment not the limitation of the estate as times consistently rise during peak demand periods, even when there is physical capacity available, suggesting that the primary constraint for intake processing and clinical throughput is clinical.
+Implication
+The results show that the problem of A&E performance deterioration is not an infrastructure problem but rather a staffing allocation and scheduling issue. The physical capacity of the department could remain unchanged, as could the number of employees, while reallocating personnel from triage to time periods when the department's workload is highest would directly address the period of time in which the department is most vulnerable to a breach.
+Improvement is therefore possible without a significant capital investment by redistributing the workforce and optimising throughputs.
+Seasonal Demand Surges are managed reactively - not proactively.
+Observation
+Admission patterns in the hospital show a distinct seasonal demand cycle and this increased pressure in winter becomes evident gradually from November, and peaks in December heading into January leading to performance deterioration.
+Evidence
+An analysis of the trend of admissions indicates that the number of admissions rises significantly during late autumn and early winter, and that the wait time for admissions starts to climb several weeks of the year prior to the formal Red operations threshold being reached.
+The importance of this pattern comes from the lag time between emergence of pressure and formal crisis recognition. Once performance metrics reach critical levels, system buffers are depleted and reactive staffing actions must take more time to be implemented before any operational recovery can take effect.
+This gap leads to a vicious circle in which the process of intervention continually lags demand escalation instead of stopping it.
+Implication
+The results show that deterioration in the operational status during winter is not a surprise. There is a structural delay in a hospital response model that only responds to formal January deterioration.
+Automatic escalation from 1 November would enable staffing to be redistributed in anticipation, discharge accelerated and elective capacity balanced, before buffers are exhausted.
+The analysis therefore provides support for an operational strategy that is "preventative" as opposed to "crisis management.
+Delayed Discharge in General Medicine Results in Upstream System Pressure.
+Observation
+Average lengths of stay in General Medicine are generalised, with delays being focused in elderly patients with comorbidities, which is in contrast to operational targets.
+Evidence
+Disaggregated patient-cohort analysis showed that elderly patients with multiple clinical conditions are responsible for a disproportionate number of extended stays outside of clinically necessary treatment durations. Many of these patients are healthy enough to leave the hospital, but are kept in the hospital until further arrangements are made for their discharge and outside care.
+This results in a downstream bed occupancy pressure which directly diminishes the transfer of patients from the A&E department to inpatient care. During periods of reasonably low demand for triage, boarding times at emergency care facilities keep growing as capacity in the downstream facilities is limited.Boarding times at emergency care facilities continue to grow, even during reasonable triage demand, as capacity at the downstream facilities becomes limited.
+A number of patient flow inefficiencies are present in both A&E and GenMed, as evidenced by the operational link between discharge delays in GenMed and A&E waiting pressure.
+Implication
+The results indicate that non-physical bed-capacity recovery is possible, albeit it may be through better coordination of discharges.
+The introduction of proactive discharge-planning intervention for elderly patients with comorbidities from day three of admission would decrease length of avoidable hospital stays, and increase throughout transfer between hospitals.
+This is a process-coordination intervention and not a clinical-capacity intervention.
+In Finding 4, the operational load in the system deteriorates the triage prioritisation.
+Observation
+During peak evening demand windows, within A&E, the Manchester Triage System performs well except for the prioritisation discipline of high acuity.
+Evidence
+Across the wider data set, there is consistently significant difference between lengths of time to treatment for patients with high acuity and for other lower acuity or priority patient groups, which indicates that triage prioritisation is generally working well.
+Time-window disaggregation shows, however, that the difference in wait times between high and lower acuity patients is significant during periods of high operational pressures, particularly during the evening. In these times, even patients with the highest priority will suffer from clinically significant delay escalation.
+The deterioration is of operational significance as P1 classification are presentation categories of immediate life threat. Even small rises in the rate of high acuity breaches, thus, are clinically relevant warning signals.
+Most importantly the deterioration is very localised in time and department and not a failing in the triage system in the hospital.
+Implication
+The results suggest that the problem of deterioration in triage during peak operational periods is not related to the deterioration of the triage framework itself, but is more related to the ability of the clinicians to go through the system quickly enough.
+The targeted operational audit outlined in Finding 1, and the staffing re-distribution in place, should be sufficient to improve consistency of high acuity prioritisation without the need for system-wide changes to protocols.
+
+Limitations
+1. Synthetic Data Environment 
+
+The information in this report is based on synthetic patient data that mimics the statistical and operational attributes of actual hospital systems. Synthetic data has been validated against published operational patterns at the NHS, but cannot account for all hospital-specific constraints and operational agreements, local demographic differences, or historical patterns of incident behaviour.
+Results should thus be taken as indications of the direction of the operational risk and opportunities for intervention, not as a predictive statement of actual performance.
+2.The Composite Bottleneck Weighting.
+This composite score is a weighted combination of the breach rate, average wait time and average length of stay. These weights are determined for operational priority, but other weights would have resulted in a moderate change in ranks within departments.
+The scoring model should therefore be understood as a comparative prioritisation, however, and should not be used to assess an operation's absolute function.
+3. Occupancy Estimation Methodology
+The data for the number of beds occupied was based on the admission and discharge time, not on a real-time bed-state management system. This method offers a good approximation of the operational occupancy, but is not able to account for dynamic intra-day movements, temporary beds in escalation areas and same-day discharge patterns.
+The idea of a real-time bed-management integration is to achieve better occupancy precision and enable a finer modelling for the flows.
+4.The Direct Staffing Roster integration is not included.
+The analysis is limited to identifying operational challenges regarding the location and time but not direct integration to the staffing roster. Therefore, it is assumed that staffing shortages are reflected in the operational pattern, but not in data available on workforce allocation.
+While the evidence is very strong that the throughput limitations are staffing related, integrating clinician roster data with staffing level data would reinforce the strength of causal attribution, and enhance the accuracy of operational recommendations.
+
+Conclusion
+The analysis shows that the main operating problems in the hospital are not due to a lack of capacity but to high and predictable bottlenecks in patient flow that are concentrated in certain parts of the system. The evidence across the board shows that temporal mismatch of the allocation of staffing resources to the intensity of demands is a key driver of operational deterioration, which is exacerbated by delayed downstream discharge processes cascading back upstream into emergency intake.
+The key conclusion is that there is a scope for significant operational improvement without substantial infrastructure investment. Targeted staffing redistribution, preemptive discharge planning, and earlier seasonal planning for escalation are all high-impact interventions that can have a positive impact on throughput, breach rates and stability of patient flow throughout the hospital system.
+The strategic implication is quite obvious: the hospital doesn't need to expand its capacity, but increase its ability to adaptively coordinate operations.
