@@ -92,13 +92,13 @@ pip install -r requirements.txt
 ```bash
 psql -U postgres -f 01_schema/create_schema.sql
 psql -U postgres -d hospital_ops -f 01_schema/seed_departments.sql
-python HealthCare_Dashboard\phase_1\import_psycopg2.py
+python 01_schema/populate_date_dimension.py
 ```
 
 ### Step 3 — Generate the data
 Open and run:
 
-**HealthCare_Dashboard\phase_2\1_Setup.py**
+02_data_generation/phase2_data_generation.ipynb
 
 Expected output: ~47,000–50,000 admission records.
 Random seed is set to 42 — output is identical on every run.
@@ -106,12 +106,12 @@ Random seed is set to 42 — output is identical on every run.
 ### Step 4 — Run the analysis
 Open and run all cells in:
 
-**HealthCare_Dashboard\phase_3\BI_Export.py**
+03_analysis/phase3_cleaning_analysis.ipynb
 
 This produces the six CSV files in /data/ that Power BI uses.
 
 ### Step 5 — Open the dashboard
-Open `HealthCare Dashboard BI.pbix` in Power BI Desktop.
+Open `04_powerbi/healthcare_dashboard.pbix` in Power BI Desktop.
 If prompted to reconnect data sources, point each source to
 the corresponding CSV in /data/.
 
@@ -129,7 +129,7 @@ the corresponding CSV in /data/.
 | Wait time distribution | Log-normal (calibrated to NHS patterns) |
 | Outlier treatment | Winsorised at P99 |
 
-See `HealthCare_Dashboard\phase_2\dataset_metadata.csv` for full generation parameters.
+See `data/dataset_metadata.csv` for full generation parameters.
 
 ---
 
