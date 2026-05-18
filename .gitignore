@@ -1,0 +1,24 @@
+# Database credentials — never commit these
+.env
+config.ini
+*.cfg
+db_config.py
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large data files (too big for GitHub, linked separately)
+data/*.csv
+!data/README_data.md
+data/*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Power BI temp files
+*.pbix.lock
