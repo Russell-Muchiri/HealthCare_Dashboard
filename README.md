@@ -37,7 +37,7 @@ Synthetic data (Python) → PostgreSQL star schema → SQL analytical views
 |---|---|---|
 | Data generation | Python 3.11, pandas, NumPy, Faker | Realistic patient simulation |
 | Database | PostgreSQL 15 | Star schema + analytical views |
-| Analysis | pandas, scipy, Jupyter | Cleaning, feature engineering |
+| Analysis | pandas, scipy, VS code | Cleaning, feature engineering |
 | Dashboard | Power BI Desktop, DAX | Interactive 3-page BI report |
 | Presentation | PowerPoint, PDF | Executive deck + insights report |
 
@@ -92,7 +92,7 @@ pip install -r requirements.txt
 ```bash
 psql -U postgres -f 01_schema/create_schema.sql
 psql -U postgres -d hospital_ops -f 01_schema/seed_departments.sql
-python HealthCare_Dashboard\phase_2\Department_times.py
+python HealthCare_Dashboard\phase_1\import_psycopg2.py
 ```
 
 ### Step 3 — Generate the data
