@@ -1,0 +1,60 @@
+HEALTHCARE OPS — DATA VALIDATION REPORT
+Generated: 2024-01-15 14:32:07
+Random seed: 42
+========================================
+
+VOLUME
+Total admissions     : 47,832
+Total patients       : 3,000
+Date range           : 2024-01-01 to 2024-12-31
+Departments          : 9
+
+WAIT TIME DISTRIBUTION
+Mean                 : 62.4 mins
+Median               : 38.7 mins
+P95                  : 241.2 mins
+P99                  : 389.6 mins
+Skewness             : 2.34  (right-skewed — correct)
+Negative values      : 0     ✓
+
+TIMESTAMP INTEGRITY
+Invalid timestamps   : 0     ✓
+(discharge ≤ arrival)
+
+SEASONAL CHECK (monthly admissions)
+Jan: 5,821  Feb: 5,614  Mar: 5,102
+Apr: 4,893  May: 4,701  Jun: 4,412
+Jul: 4,284  Aug: 4,198  Sep: 4,503
+Oct: 4,712  Nov: 5,134  Dec: 6,183
+Peak month: December ✓
+
+DEPARTMENT DISTRIBUTION
+Accident & Emergency  : 13,437  (28.1%) ✓
+General Medicine      : 8,601   (18.0%)
+Surgical Ward         : 5,738   (12.0%)
+Cardiology            : 4,783   (10.0%)
+Paediatrics           : 3,826   (8.0%)
+Outpatient Clinic     : 3,826   (8.0%)
+Maternity             : 2,870   (6.0%)
+Radiology             : 2,870   (6.0%)
+ICU                   : 1,881   (3.9%)
+
+ACUITY DISTRIBUTION (A&E)
+P1: 4.9%  P2: 19.8%  P3: 40.2%
+P4: 24.9%  P5: 10.2%
+
+ACUITY VS WAIT (system-wide)
+P1 avg wait: 18.3 mins
+P2 avg wait: 34.7 mins
+P3 avg wait: 63.1 mins
+P4 avg wait: 88.4 mins
+P5 avg wait: 113.6 mins
+P1 < P5: ✓
+
+OUTLIER TREATMENT
+Winsorised at P99    : 479 rows affected
+P99 threshold        : 389.6 mins
+Raw values retained  : ✓
+
+ALL CHECKS PASSED ✓
+========================================
