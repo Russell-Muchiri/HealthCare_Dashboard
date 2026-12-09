@@ -45,8 +45,7 @@ Synthetic data (Python) → PostgreSQL star schema → SQL analytical views
 
 ## Key Design Decisions
 
-These are the non-obvious choices in this project. Being able to
-explain them is more important than the code itself.
+These are the non-obvious choices in this project.
 
 **Why a star schema?**
 Optimised for analytical read performance. Power BI and Tableau
